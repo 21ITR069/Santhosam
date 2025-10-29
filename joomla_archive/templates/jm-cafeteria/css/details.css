@@ -1,0 +1,119 @@
+/*--------------------------------------------------------------
+# Copyright (C) joomla-monster.com
+# License: http://www.joomla-monster.com/license.html Joomla-Monster Proprietary Use License
+# Website: http://www.joomla-monster.com
+# Support: info@joomla-monster.com
+---------------------------------------------------------------*/
+
+/*********************** DETAILS OF LAYOUT ELEMENTS ***********************/ 
+
+/********** logo **********/
+
+h1#jm-logo {
+	margin: 0;
+}
+
+h1#jm-logo a:link,
+h1#jm-logo a:visited {
+	text-decoration: none;
+	display: block;
+}
+
+/********** search **********/
+
+#jm-search div.search label,
+.jm-module div.search label {
+	vertical-align: middle;
+	margin: 0 10px 0 0;
+	display: inline-block;
+}
+
+#jm-search input[type="image"],
+.jm-module input[type="image"] {
+	background: none;
+	padding: 0;
+	margin: 0 0 0 -25px;
+}
+
+/********** newsflash **********/
+
+.newsflash .newsflash-title {
+	font-size: 1em;
+	font-weight: bold;
+	font-style: italic;
+}
+
+.newsflash a.readmore {
+	margin-bottom: 10px;
+}
+
+a.readmore {
+	display: inline-block;
+    text-decoration: none;
+	padding: 0 15px 0 0;
+    cursor: pointer;
+	font-size: 0.9em;
+}
+
+a.readmore:hover {
+	text-decoration: underline;
+}
+
+/********** pathway **********/
+
+#jm-pathway span.showHere {
+	font-weight: bold;
+	margin: 0 3px 0 0;
+}
+
+#jm-pathway h3 {
+	font-size: 1em;
+	line-height: 1.5em;
+	font-weight: bold;
+	float: left;
+	margin: 0 5px 0 0;
+	color: #727171;
+}
+
+/********** copyrights **********/
+
+#jm-copyrights p {
+	margin: 0;
+}
+
+/********** doctextsizer list **********/
+
+.smallview body { /*CSS for "small font" setting*/
+	font-size: 12px;
+}
+
+.normalview body { /*CSS to return page to default setting (with no additional CSS rules added)*/
+}
+
+.largeview body { /*CSS for "large font" setting*/
+	font-size: 16px;
+}
+
+.smallview ul li {
+	background-position: left 6px;
+}
+
+.largeview ul li {
+	background-position: left 8px;
+}
+
+.smallview ul.linked li a {
+	background-position: left 7px;
+}
+
+.largeview ul.linked li a {
+	background-position: left 10px;
+}
+
+.smallview ul.rounded li {
+	background-position: left 6px;
+}
+
+.largeview ul.rounded li {
+	background-position: left 9px;
+}

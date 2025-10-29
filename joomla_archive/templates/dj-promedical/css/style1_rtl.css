@@ -1,0 +1,240 @@
+/*--------------------------------------------------------------
+# Copyright (C) joomla-monster.com
+# License: http://www.joomla-monster.com/license.html Joomla-Monster Proprietary Use License
+# Website: http://www.joomla-monster.com
+# Support: info@joomla-monster.com
+---------------------------------------------------------------*/
+
+/*********************** BLUE COLOR STYLES ***********************/
+
+/** details.css **/
+	
+#jm-logo-sitedesc {
+	color: #109bcf;
+}
+
+h1#jm-logo a {
+	color: #109bcf;
+}
+
+#jm-pathway { 
+	color: #0b6486;
+}
+
+a.pathway { 
+	color: #0b6486;
+}
+
+/** editor.css **/
+
+a.readon {
+	background: url(../images/style1/doc_RTL.png) right center no-repeat;	
+}
+
+ul.linked li a {
+	color: #0B6486;
+}
+
+ul.square li {
+	background: url(../images/style1/li_square.png) 100% 7px no-repeat;
+}
+
+ul.square li li, ul.square li ul.square li {
+	background: url(../images/style1/li.png) 100% 8px no-repeat;
+}
+
+/** modules.css **/
+
+.jm-module h3.jm-title {
+	color: #0B6486;
+}
+
+#jm-header-mod .jm-module {
+	color: #0b6486;
+}
+
+.jm-moduletable h3.jm-mod-title {
+	color: #0b6486;
+}
+
+/** layout  **/ 
+	
+#jm-bg-right {
+	background: url(../images/style1/menu_bg.png) top left repeat-x;
+}
+
+#jm-page {
+	border-top: solid 6px #109bcf;
+}
+
+#jm-fontswitcher {
+	background: url(../images/style1/resizer_bg.png) no-repeat center top;
+}
+
+#jm-dj-topmenu {
+	background: url(../images/style1/menu_bg.png) top left repeat-x;
+}
+
+#jm-bottom1 {
+	border-top: 5px solid #109bcf;
+}
+
+/** menus.css **/
+	
+/** reset.css **/
+	
+ul li {
+    background: url(../images/style1/arrow_RTL.png) 100% 7px no-repeat;
+}
+	
+a:link, a:visited {
+	color: #0B6486;
+}
+
+/** template.css **/
+	
+div.blog h2, 
+div.item-page h2, 
+div.blog-featured h2 {
+   	color: #0b6486;
+}
+
+div.blog-featured h2 a:link, div.blog-featured h2 a:visited, 
+div.blog h2 a:link, div.blog h2 a:visited, 
+div.item-page h2 a:link, div.item-page h2 a:visited {
+    color: #0b6486;
+}
+
+div.contact h2 span.contact-name {
+    color: #0b6486;
+}
+
+div.items-more h3 {
+   	color: #0b6486;
+}
+
+.newsflash-title {
+	color: #0b6486;
+}
+
+div#contact-slider h3.title.pane-toggler-down a:link,
+div#contact-slider div.panel h3.title.pane-toggler-down a:visited {
+    color: #0b6486;
+}
+
+div#contact-slider .panel h3#basic-details.title.pane-toggler-down a:link,
+div#contact-slider .panel h3#basic-details.title.pane-toggler-down a:visited {
+	color: #0b6486;
+}
+
+div#contact-slider h3.title.pane-toggler a:hover{
+    color: #0b6486;
+}
+
+p.readmore a:link, p.readmore a:visited {    
+   	background: url(../images/style1/doc_RTL.png) right center no-repeat;
+}
+
+a.readmore:link, a.readmore:visited {
+   	background: url(../images/style1/doc_RTL.png) right center no-repeat;   
+}
+
+.panel h3#basic-details.title.pane-toggler-down a:link,
+.panel h3#basic-details.title.pane-toggler-down a:visited {
+	color: #0b6486;
+}
+
+.panel h3#basic-details.title a:hover,
+.panel h3#basic-details.title a:active {
+	color: #0b6486;
+}
+
+.tabs dt.tabs.basic-details.open h3 a:link,
+.tabs dt.tabs.basic-details.open h3 a:visited  {
+	color: #0b6486;
+}
+
+.tabs dt.tabs.basic-details h3 a:hover {
+	color: #0b6486;
+}
+
+/** djmenu.css **/
+	
+.dj-main li a.dj-up_a span {
+	border-left: solid 1px #43aad2;
+	border-right: none;
+}
+
+.dj-main li:hover ul.dj-submenu {
+	background:	#0a91c4;
+	border: 1px solid #0a91c4;
+}
+
+.dj-main li:hover ul.dj-submenu li {
+	border-top: 1px solid #43aad2;
+}
+
+.dj-main li:hover li:hover ul, 
+.dj-main li:hover li:hover li:hover ul, 
+.dj-main li:hover li:hover li:hover li:hover ul, 
+.dj-main li:hover li:hover li:hover li:hover li:hover ul {
+	background:	#0a91c4;
+	border-left: 1px solid #43aad2;
+	border-right: 1px solid #43aad2;
+}
+
+/** djmenu_fx.css **/
+	
+.dj-main li a.dj-up_a span {
+	border-left: solid 1px #43aad2;
+	border-right: none;
+}
+
+.dj-main li.hover ul.dj-submenu {
+	background:	#0a91c4;
+	border: 1px solid #0a91c4;
+}
+
+.dj-main li.hover ul.dj-submenu li {
+	border-top: 1px solid #43aad2;
+}
+
+.dj-main li.hover li.hover ul, 
+.dj-main li.hover li.hover li.hover ul, 
+.dj-main li.hover li.hover li.hover li.hover ul, 
+.dj-main li.hover li.hover li.hover li.hover li.hover ul {
+	background:	#0a91c4;
+	border-left: 1px solid #43aad2;
+	border-right: 1px solid #43aad2;
+}
+
+/** djcatalog **/
+
+.djf_mod .djf_text h3 {
+	color: #0B6486;
+}
+
+.djf_mod .djf_pag span.button {
+    border: 1px solid #0B6486;
+	color: #0B6486;
+}
+
+.djf_mod .djf_pag span.active {
+    background: #0B6486;
+}
+
+.djf_text a.btn,
+div.mod_djc_item .djc_readon a:link,
+div.mod_djc_item .djc_readon a:visited {
+   	background: url(../images/style1/doc_RTL.png) no-repeat right center;
+}
+
+#djcatalog h2.djc_title {
+	color: #0B6486;
+}
+
+/** djimageslider **/
+
+.slide-desc-bg {
+    background: #0B6486;
+}

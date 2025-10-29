@@ -1,0 +1,616 @@
+/*--------------------------------------------------------------
+# Copyright (C) joomla-monster.com
+# License: http://www.joomla-monster.com/license.html Joomla-Monster Proprietary Use License
+# Website: http://www.joomla-monster.com
+# Support: info@joomla-monster.com
+---------------------------------------------------------------*/
+
+/*********************** FOR RTL LANGUAGES ************************/
+
+/********** details **********/
+
+#jm-search div.search label,
+.jm-module div.search label {
+	margin: 0 0 0 10px;
+}
+
+#jm-search input[type="image"],
+.jm-module input[type="image"] {
+	margin: 0 -25px 0 0;
+}
+
+#jm-pathway span.showHere {
+	margin: 0 0 0 3px;
+	display: inline-block;
+}
+
+#jm-pathway h3 {
+	float: right;
+	margin: 0 0 0 5px;
+}
+
+#jm-pathway a:link,
+#jm-pathway a:visited {
+	display: inline-block;
+}
+
+a.readmore {
+	padding: 0 0 0 15px;
+}
+
+.smallview ul li {
+	background-position: right 6px;
+}
+
+.largeview ul li {
+	background-position: right 8px;
+}
+
+.smallview ul.linked li a {
+	background-position: right 7px;
+}
+
+.largeview ul.linked li a {
+	background-position: right 10px;
+}
+
+.smallview ul.rounded li {
+	background-position: right 6px;
+}
+
+.largeview ul.rounded li {
+	background-position: right 9px;
+}
+
+/********** editor **********/
+
+a.readon:link,
+a.readon:visited {
+    float: right;
+	padding: 0 0 0 15px; 
+}
+
+p.green {
+    border-left: auto;
+    border-right: 3px solid #93AE4F;
+    padding: 0 10px 0 0;
+}
+
+p.blue {
+    border-left: auto;
+    border-right: 3px solid #9CC5C9;
+    padding: 0 10px 0 0;
+}
+
+p.red {
+    border-left: auto;
+    border-right: 3px solid #B32905;
+    padding: 0 10px 0 0;
+}
+
+p.orange {
+    border-left: auto;
+    border-right: 3px solid #D56339;
+    padding: 0 10px 0 0;
+}
+
+p.violet {
+    border-left: auto;
+    border-right: 3px solid #8C6F72;
+    padding: 0 10px 0 0;
+}
+
+ul.clock li {
+    background: url(../images/clock.png) no-repeat right center;
+    padding: 5px 25px 5px 0;
+}
+
+/********** layout **********/
+
+#jm-search,
+#jm-slogan {
+	float: left;
+}
+
+#jm-search {
+	padding: 0 20px 0 0;
+}
+
+#jm-logo-sitedesc {
+	left: auto;
+	right: 3px;
+}
+
+#jm-topmenu {
+	float: left;
+	text-align: left;
+}
+
+#jm-pathway {
+	float: right;
+}
+
+#jm-font-switcher {
+	float: left;
+	text-align: left;
+}
+
+#jm-maincontent,
+#jm-content-top {
+	float: right;
+}
+
+#jm-maincontent-in {
+	margin-right: 0;
+	margin-left: 20px;
+}
+
+#jm-style-power {
+	float: left;
+}
+
+#jm-stylearea {
+	text-align: left;
+}
+
+#jm-copyrights {
+	float: right;
+}
+
+/********** dj-menu **********/
+
+.dj-main li a.dj-up_a span span.image-title {
+	padding: 0 5px 0 0;
+}
+
+.dj-main li:hover ul.dj-submenu,
+.dj-main li.hover ul.dj-submenu {
+	left: auto;
+	right: 0;
+}
+
+.dj-main li:hover ul.dj-submenu li,
+.dj-main li.hover ul.dj-submenu li {
+	float: right; 
+}
+
+.dj-main li:hover ul.dj-submenu li a,
+.dj-main li.hover ul.dj-submenu li a {
+	text-align: right;
+}
+
+.dj-main li ul.dj-submenu li a.dj-more {
+     background: url(../images/djmenu_more_rtl.png) 10px center no-repeat;
+}
+
+.dj-main li.hover ul.dj-submenu li a.dj-more:hover {
+     background: url(../images/djmenu_more_rtl.png) 10px center no-repeat;
+}
+
+.dj-main li.hover ul.dj-submenu li a.dj-more-active {
+     background: url(../images/djmenu_more_rtl.png) 10px center no-repeat;
+}
+
+.dj-main li.hover ul.dj-submenu li a.dj-more-active:hover {
+     background: url(../images/djmenu_more_rtl.png) 10px center no-repeat;
+}
+
+.dj-main li:hover ul,
+.dj-main li:hover li:hover ul,
+.dj-main li:hover li:hover li:hover ul,
+.dj-main li:hover li:hover li:hover li:hover ul,
+.dj-main li:hover li:hover li:hover li:hover li:hover ul,
+.dj-main li.hover ul,
+.dj-main li.hover li.hover ul,
+.dj-main li.hover li.hover li.hover ul,
+.dj-main li.hover li.hover li.hover li.hover ul,
+.dj-main li.hover li.hover li.hover li.hover li.hover ul {
+    left: auto; 
+    right: 225px; 
+}
+
+.dj-main ul, 
+.dj-main li:hover ul ul,
+.dj-main li:hover li:hover ul ul,
+.dj-main li:hover li:hover li:hover ul ul,
+.dj-main li:hover li:hover li:hover li:hover ul ul,
+.dj-main ul, 
+.dj-main li.hover ul ul,
+.dj-main li.hover li.hover ul ul,
+.dj-main li.hover li.hover li.hover ul ul,
+.dj-main li.hover li.hover li.hover li.hover ul ul {
+	left: auto;
+    right: 0;
+}
+
+.dj-main li.hover li.hover a.dj-more, 
+.dj-main li.hover li.hover li.hover a.dj-more, 
+.dj-main li.hover li.hover li.hover li.hover a.dj-more, 
+.dj-main li.hover li.hover li.hover li.hover li.hover a.dj-more {
+     background: url(../images/djmenu_more_rtl.png) 10px center no-repeat;
+}
+
+.dj-main li.hover li.hover li a.dj-more, 
+.dj-main li.hover li.hover li.hover li a.dj-more, 
+.dj-main li.hover li.hover li.hover li.hover li a.dj-more {
+     background: url(../images/djmenu_more_rtl.png) 10px center no-repeat;
+}
+
+/********** menu **********/
+
+ul.menu li a:link, 
+ul.menu li a:visited, 
+ul.menu li span.separator {
+	padding: 5px 20px 5px 0; 
+	background: url(../images/li_rtl.png) right center no-repeat;
+}
+
+ul.menu li span.image-title {
+	margin: 0 10px 0 0;
+}
+
+ul.menu li ul li {
+    padding: 0 20px 0 0;
+}
+
+ul.menu li ul li a:link, 
+ul.menu li ul li a:visited, 
+ul.menu li ul li.active a, 
+ul.menu li ul li.active li a, 
+ul.menu li ul li.active li li a, 
+ul.menu li ul li.active li li li a {
+   	padding: 5px 20px 5px 0;
+	background: url(../images/li_rtl.png) right center no-repeat;
+}
+
+ul.menu li ul li a:hover,
+ul.menu li ul li li a:hover,
+ul.menu li ul li li li a:hover,
+ul.menu li ul li li li li a:hover,
+ul.menu li ul li li li li li a:hover {
+	background: url(../images/li_rtl.png) right center no-repeat;
+}
+
+ul.menu li ul li.active a, 
+ul.menu li ul li li.active a,
+ul.menu li ul li li li.active a, 
+ul.menu li ul li li li li.active a, 
+ul.menu li ul li li li li li.active a {
+	background: url(../images/li_rtl.png) right center no-repeat;
+}
+
+/********** modules **********/
+
+#jm-middle .rowcount_1 .middle-in {
+	float: right;
+}
+
+#jm-middle .rowcount_2 .middle-in {
+	float: right;
+}
+
+#jm-middle .rowcount_2 .middle-row-first .jm-module {
+	margin: 0 0 20px 10px;
+}
+
+#jm-middle .rowcount_2 .middle-row-last .jm-module {
+	margin: 0 10px 20px;
+}
+
+#jm-bottom-mods .rowcount_1 .bottom-in,
+#jm-bottom-mods .rowcount_2 .bottom-in,
+#jm-bottom-mods .rowcount_3 .bottom-in,
+#jm-bottom-mods .rowcount_4 .bottom-in {
+	float: right;
+}
+
+#jm-bottom-mods .rowcount_4 .bottom-in .bottom-bg,
+#jm-bottom-mods .rowcount_3 .bottom-in .bottom-bg,
+#jm-bottom-mods .rowcount_2 .bottom-in .bottom-bg  {
+	border-left: none;
+	border-right: 1px solid #cccccc;
+    -webkit-box-shadow: inset -1px 0px 0px 0px #e8e8e8;
+    -moz-box-shadow: inset -1px 0px 0px 0px #e8e8e8;
+    box-shadow: inset -1px 0px 0px 0px #e8e8e8;
+}
+
+#jm-bottom-mods .rowcount_4 .bottom-in.bottom-row-first .jm-module {
+	margin: 0 10px 20px 20px;
+}
+
+#jm-bottom-mods .rowcount_4 .bottom-in.bottom-row-last .jm-module {
+	margin: 0 20px 20px 10px;
+}
+
+/********** reset **********/
+
+ul li {
+	margin: 0 3px 0 0;
+	padding: 0 20px 0 0;
+	background-image: url(../images/li_rtl.png);
+	background-position: right 7px;
+}
+
+ul li ul li {
+	padding: 0 20px 0 0;
+}
+
+
+
+/********** global **********/
+
+div.registration form#member-registration fieldset dt, 
+div.profile form#member-profile fieldset dt,
+div.profile fieldset#users-profile-core dt,
+div.profile fieldset#users-profile-custom dt,
+div.profile-edit form#member-profile fieldset dt, 
+div.remind fieldset dt, 
+div.reset fieldset dt {
+    float: right;
+}
+
+.category-name a:link,
+.category-name a:visited {
+	display: inline-block;
+}
+
+input, select, textarea {
+    padding: 6px 10px 6px 0;
+}
+
+input#modlgn-remember {
+    margin: 0 0 0 10px;
+}
+
+ul.pagenav li.pagenav-prev {
+    float: right;
+}
+
+ul.pagenav li.pagenav-next {
+    float: left;
+}
+
+a.pagenav,
+span.pagenav {
+	display: inline-block;
+	height: 18px;
+	line-height: 18px;
+}
+
+div.pagination li {
+    margin: 0 0 0 3px;
+}
+
+div.pagination ul li.pagination-start {
+	margin: 0 0 0 3px;
+}
+
+div.pagination ul li.pagination-prev {
+	margin: 0 0 0 3px;
+}
+
+div.pagination ul li.pagination-end {
+	margin: 0 3px 0 0;
+}
+
+.cols-2 .column-1 {
+    float: right;
+}
+
+.cols-2 .column-2 {
+    float: left;
+}
+
+.cols-3 .column-1, 
+.cols-3 .column-2, 
+.cols-3 .column-3 {
+    float: right;
+}
+
+.cols-4 .column-1, 
+.cols-4 .column-2, 
+.cols-4 .column-3, 
+.cols-4 .column-4 {
+    float: right;
+}
+
+.cols-4 .column-2 {
+	padding: 0 2% 0 1%;
+}
+
+.cols-4 .column-3 {
+	padding: 0 1% 0 2%;
+}
+
+ul.actions {
+    text-align: left;
+}
+
+p.readmore a:link, 
+p.readmore a:visited {
+    float: left;
+	padding: 0 0 0 15px;
+	background: url(../images/readmore_rtl.png) no-repeat left center;
+}
+
+div#article-index {
+    float: left;
+    margin: 0 10px 0 0;
+}
+
+div.pagenavcounter {
+    float: left;
+    margin: 0 10px 10px 0;
+}
+
+.tabs dt.tabs {
+	float: right;
+	margin: 0 0 -1px 5px;
+}
+
+dd.tabs { 
+	border-radius: 5px 0 5px 5px;
+	-moz-border-radius: 5px 0 5px 5px;
+	-webkit-border-radius: 5px 0 5px 5px;
+}
+
+/********** dj-imageslider **********/
+
+.djslider {
+	direction: ltr;
+}
+
+.djslider .slide-desc-text {
+	text-align: right;
+}
+
+.djslider a.readmore:link,
+.djslider a.readmore:visited {
+	float: left;
+}
+
+.djslider span.load-button {
+	float: right;
+}
+
+#jm-header .djslider .navigation-container-custom {
+	right: auto;
+	left: 150px;
+}
+
+#jm-middle .djslider .navigation-container-custom {
+	right: auto;
+	left: 0;
+}
+
+#jm-middle .djslider .slide-text {
+	background: url(../images/slider_quote_rtl.png) no-repeat top right;
+	padding: 0 30px 0 0;
+}
+
+/********** dj-catalog2 **********/
+
+#djcatalog .djc_category_info a:link, 
+#djcatalog .djc_category_info a:visited,
+#djcatalog .djc_producer_info a:link,
+#djcatalog .djc_producer_info a:visited,
+#djcatalog .djc_price span,
+div.mod_djc_items .djc_category_info a:link,
+div.mod_djc_items .djc_category_info a:visited, 
+div.mod_djc_items .djc_producer_info a:link,
+div.mod_djc_items .djc_producer_info a:visited, 
+div.mod_djc_items .djc_price span {
+	display: inline-block;
+}
+
+#djcatalog .djc_images {
+    float: left;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+#djcatalog .djc_thumbnail {
+    float: right;
+}
+
+#djcatalog .djc_tabs .nav-tabs > li {
+    margin: 0 0 0 10px;
+}
+
+#djcatalog .djc_items .djc_image, 
+#djcatalog .djc_related_items .djc_image {
+    float: right;
+    margin: 0 0 10px 10px;
+}
+
+#djcatalog .djc_subcategories_grid .djc_subcategory {
+    float: right;
+}
+
+#djcatalog .djc_subcategories_grid .djc_subcategory_col_first .djc_subcategory_bg {
+    margin-left: 2px;
+	margin-right: 0;
+}
+
+#djcatalog .djc_subcategories_grid .djc_subcategory_col_last  .djc_subcategory_bg {
+	margin-right: 2px;
+    margin-left: 0;
+}
+
+#djcatalog .djc_items .djc_item, 
+#djcatalog .djc_related_items .djc_item {
+    float: right;
+}
+
+#djcatalog .djc_item_col_first .djc_item_bg {
+    margin-left: 2px;
+	margin-right: 0;
+}
+
+#djcatalog .djc_item_col_last .djc_item_bg {
+	margin-right: 2px;
+    margin-left: 0;
+}
+
+#djcatalog .djc_filter_list li, 
+#djcatalog .djc_filter_search li, 
+#djcatalog .djc_order_buttons li {
+    float: right;
+    margin: 0 0 0 10px;
+}
+
+#djcatalog .djc_items .djc_item .djc_featured_image, 
+#djcatalog .featured_item .djc_featured_image {
+    right: auto;
+    left: 4px;
+}
+
+#djcatalog.djc_item .djc_featured_image {
+    float: right;
+    margin: 6px 0 0 5px;
+}
+
+.djf_mod .djf_left,
+.djf_mod .djf_gal {
+	float: right;
+}
+
+.djf_mod .djf_img {
+    float: right;
+    margin: 0 0 0 10px;
+}
+
+.djf_text a.btn,
+.djc_readon a:link,
+.djc_readon a:visited {
+	float: left;
+	padding: 0 0 0 15px;
+}
+
+.djf_text a.btn,
+.djf_mod a.readon {
+	float: left;
+}
+
+.mod_djc_items .djc_image {
+	float: right;
+	margin: 0 0 15px 15px;
+}
+
+#djcatalog .djc_atoz ul li {
+    float: right;
+}
+
+.addthis_toolbox {
+    float: right;
+    direction: ltr;
+}
+
+ .djc_comments .fb-comments iframe {   
+    position: relative !important;
+}
+
+.djf_mod .djf_gal .djc_col {
+    float: right;
+    padding: 0 0 5px 5px;
+}

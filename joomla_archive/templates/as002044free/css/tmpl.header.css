@@ -1,0 +1,403 @@
+/**************************************************************************************/
+/*
+/*		Designed by 'AS Designing'
+/*		Web: http://www.asdesigning.com
+/*		Web: http://www.astemplates.com
+/*		License: GNU/GPL
+/*
+/**************************************************************************************/
+
+
+/**************************************************************************************/
+/*   Header
+/**************************************************************************************/
+/**************************************************************************************/
+
+
+#header
+{
+	width: 100%;
+	margin: 0px 0px 0px 0px;
+	background-position: left top;
+	background-repeat: no-repeat;
+}
+
+#header.fullheader
+{
+	background-position: bottom center;
+	background-repeat: no-repeat;
+	margin: 0px 0px 30px 0px;
+}
+
+#header .content
+{
+	margin: 0px auto 0px auto;
+	overflow: visible;	
+}
+
+#header .breadrow .content
+{
+	overflow: hidden;
+}
+
+
+/**************************************************************************************/
+/*   Row 1			  																  */
+
+
+#header .row1
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 30px 0px;		
+	overflow: hidden;
+}
+
+
+/**************************************************************************************/
+/*   Row 2			  																  */
+
+
+#header .row2 #companyname
+{
+	float: left;
+	height: 150px;
+	margin: 5px 0px 5px 0px;	
+}
+
+#header .row2 .companyname
+{
+	margin: 0px 0px 0px 0px;
+	padding: 40px 0px 0px 0px;
+    font-weight: normal;
+	border: none;
+}
+
+#header .row2 #companyname a
+{
+	border: none;
+}
+
+#header .row2 .slogan
+{
+	border: none;
+	font-size: 10px;
+	font-weight: normal;
+	margin: 0px 1px -3px 0px;
+	text-align: right;	
+}
+
+#header .row2
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+}
+
+#header .row2 #mainmenu
+{
+	width: auto;
+	height: 60px;
+	float: right;
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+	position: relative;		
+	z-index: 20;
+	text-align: center;
+}
+
+#header .row2 #mainmenu ul.menu
+{
+	float: left;
+	display: block;
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;	
+	text-align: center;
+	list-style-type: none;
+	overflow: visible;
+	z-index: -1;
+}
+
+#header .row2 #mainmenu ul.menu li 
+{  
+	float: left;
+	height: 130px;
+	margin: 0px 0px 0px 0px;	
+	padding: 0px 0px 0px 0px;
+	position: relative; 
+	list-style: none; 
+	background: none;
+	z-index: 100;
+	overflow: visible;
+	display: none;
+}
+
+#header .row2 #mainmenu ul.menu li a 
+{
+	height: 34px;
+	display: block;	
+	margin: 0px 0px 5px 0px;	
+	padding: 90px 25px 5px 25px; 
+	font-weight: bold;
+	text-decoration: none;  
+	border: none;
+	border-style: none;
+	outline-style: none;
+	position: relative;
+	text-align: center;
+}
+
+#header .row2 #mainmenu ul.menu li.current,
+#header .row2 #mainmenu ul.menu li.active,
+#header .row2 #mainmenu ul.menu li.actives,
+#header .row2 #mainmenu ul.menu li:hover
+{
+	display: block;
+	background-position: left top;
+	background-repeat: repeat-x;	
+}
+
+#header .row2 #mainmenu ul.menu li span
+{
+	display: block;
+}
+
+#header .row2 #mainmenu ul.menu ul 
+{
+	display: none; 
+	margin: 0px 0px 0px 0px;
+	padding: 25px 0px 25px 0px;
+	top: 115px;
+	left: 45px; 
+	position: absolute !important;
+	z-index: 10 !important;
+	overflow: visible;
+	text-shadow: none;
+	z-index: 100;	
+}
+
+#header .row2 #mainmenu ul.menu > ul > li  
+{
+	float: none !important; 
+}
+
+#header .row2 #mainmenu ul.menu ul .bgtop,
+#header .row2 #mainmenu ul.menu ul .bgbottom
+{
+	padding: 0px;
+	margin: 0px;
+}
+
+#header .row2 #mainmenu ul.menu ul li
+{ 	
+	height: 15px;
+	margin: 0px 0px 0px 0px;
+	padding: 7px 0px 6px 0px;
+	border: none;
+}
+
+#header .row2 #mainmenu ul.menu ul li a 
+{ 	
+	margin: 0px 0px 0px 0px !important;	
+	padding: 0px 0px 0px 35px !important; 
+	text-align: left;		
+	display: block; 
+	text-decoration:none;
+	outline-style: none;
+	border: none;	
+	background-image: none;
+	border-radius: 0px;
+}
+
+#header .row2 #mainmenu ul.menu li.current ul,
+#header .row2 #mainmenu ul.menu li.active ul,
+#header .row2 #mainmenu ul.menu li.actives ul,
+#header .row2 #mainmenu ul.menu li:hover ul
+#header .row2 #mainmenu ul.menu ul li,
+#header .row2 #mainmenu ul.menu ul li:hover
+{
+}
+
+#header .row2 #mainmenu ul.menu ul li.parent
+{
+	background-position: top right;
+}
+
+#header .row2 #mainmenu ul.menu ul ul 
+{
+	display: none;
+	margin: 0px 0px 0px 0px;
+	padding: 25px 0px 25px 0px;
+	top: 3px;
+}
+
+#header .row2 #mainmenu ul.menu ul ul li
+{
+}
+
+#header .row2 #mainmenu ul.menu ul ul li a 
+{ 	
+	display: block; 
+	text-decoration: none;
+}
+
+#header .row2 #mainmenu ul.menu ul li.parent ul li a
+{
+	background-image: none;
+}
+
+#header .row2 .headerimg
+{
+	float: right;	
+}
+
+	
+/**************************************************************************************/
+/*  Header Row 3 			  														  */
+
+#header .row3
+{
+	width: 100%;
+	padding: 0px 0px 25px 0px;
+	margin: 0px;
+	background-color: transparent;
+}
+
+#header .row3 .content
+{
+	margin: 0px auto 0px auto;	
+	padding: 0px;
+	overflow: hidden;	
+	display: block;
+	clear: both;
+}
+
+#header .row3 h1,
+#header .row3 h2, 
+#header .row3 h3,
+#header .row3 h4,
+#header .row3 h5
+{
+	margin: 0px 0px 15px 0px;
+	padding: 0px 0px 0px 0px;	
+}
+
+#header .row3 .slider
+{
+	float: left;
+	padding: 0px 0px 0px 0px;
+	margin: 30px 0px 0px 0px;	
+}
+
+#header .row3 p
+{
+	padding: 0px 0px 10px 0px;	
+}
+
+#header .row3col1
+{
+	float: right;
+	margin: 0px 0px 0px 0px;	
+}
+
+#header .row3col2
+{
+	float: right;
+	margin: 0px 0px 0px 0px;
+}
+
+#header .row3 .search
+{
+	margin: 0px 0px 0px 0px;
+}
+
+#header .row3 .search input
+{
+	border: none;
+	width: 205px;	
+}
+
+/**************************************************************************************/
+/*   Row 4			  																  */
+
+
+#header .row4
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 30px 0px;		
+	overflow: hidden;
+}
+
+#header .row4 h1,
+#header .row4 h2,
+#header .row4 h3
+{
+	margin: 0px 0px 15px 0px;
+	padding: 0px 0px 0px 0px;
+	overflow: hidden !important;
+	text-shadow: none;	
+}
+
+#header .row4 p
+{
+	padding: 0px 0px 0px 0px;	
+}
+
+#header .row4 p img
+{
+	margin: 0px 0px 0px 0px;	
+}
+
+#header .row4 li
+{
+	padding: 0px 0px 0px 20px;
+}
+
+#header .row4 .content
+{
+	overflow: hidden;
+}
+
+#header .row4 .wrapper
+{
+	overflow: hidden;
+	margin: 0px 0px 0px 0px;	
+}
+
+#header .row4 .moduletable
+{
+	margin: 0px 0px 0px 0px;
+	padding: 15px 25px 80px 25px;	
+}
+
+#header .row4 .row4col1,
+#header .row4 .row4col2,
+#header .row4 .row4col3,
+#header .row4 .row4col4
+{
+	float: left;
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
+
+#header .row4 ul
+{
+	clear: none;
+}
+
+#header .row4 img.left
+{
+	margin: 0px 20px 10px 0px;	
+}
+
+#header .row4 img.right
+{
+	margin: 0px 0px 10px 20px;	
+}
+
+#header .row4 button, 
+#header .row4 .button, 
+#header .row4 .validate, 
+#header .row4 .readmore
+{
+	float: left;	
+}

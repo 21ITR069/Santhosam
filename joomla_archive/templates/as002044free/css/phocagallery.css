@@ -1,0 +1,31 @@
+/**************************************************************************************/
+/*
+/*		Designed by 'AS Designing'
+/*		Web: http://www.asdesigning.com
+/*		Web: http://www.astemplates.com
+/*		License: GNU/GPL
+/*
+/**************************************************************************************/
+
+#phocagallery-module-ri
+{
+	overflow: hidden;	
+}
+
+#phocagallery-module-ri center
+{
+	margin-left: 0px !important;
+}
+
+#phocagallery-module-ri center
+{
+	margin-top: 6px !important;
+}
+
+#phocagallery-module-ri div.mosaic a img 
+{
+    border: 1px solid #AAAAAA;
+	box-shadow: 1px 1px 1px 0px #000000;
+}
+
+

@@ -1,0 +1,975 @@
+/*--------------------------------------------------------------
+ # Copyright (C) joomla-monster.com
+ # License: http://www.joomla-monster.com/license.html Joomla-Monster Proprietary Use License
+ # Website: http://www.joomla-monster.com
+ # Support: info@joomla-monster.com
+ ---------------------------------------------------------------*/
+/****general styles of joomla****/
+/**registration, login**/
+span.star, strong.red, .invalid {
+    color: #ff0000;
+}
+
+div.login fieldset {
+    border: none;
+}
+
+div.registration fieldset, 
+div.profile fieldset, 
+div.profile-edit fieldset, 
+div.remind fieldset, 
+div.reset fieldset, 
+div.login fieldset, 
+div.edit fieldset {
+    border: 1px solid #e1e4e5;
+    margin: 0 0 10px 0;
+    padding: 5px;
+}
+
+div.registration fieldset legend, 
+div.profile fieldset legend, 
+div.profile-edit fieldset legend,
+div.edit fieldset legend {
+    font-weight: bold;
+}
+
+div.registration form#member-registration fieldset dt, 
+div.profile form#member-profile fieldset dt,
+div.profile fieldset#users-profile-core dt,
+div.profile fieldset#users-profile-custom dt,
+div.profile-edit form#member-profile fieldset dt, 
+div.remind fieldset dt, 
+div.reset fieldset dt {
+    float: left;
+    clear: both;
+    padding: 2px;
+    min-width: 200px;
+    line-height: 26px;
+}
+
+div.registration form#member-registration fieldset dd, 
+div.profile form#member-profile fieldset dd, 
+div.profile fieldset#users-profile-core dd,
+div.profile fieldset#users-profile-custom dd,
+div.profile-edit form#member-profile fieldset dd, 
+div.remind fieldset dd, div.reset fieldset dd {
+    float: none;
+    padding: 2px;
+    line-height: 26px;
+}
+
+div.formelm label,
+div.formelm-area label {
+    display: inline-block;
+    min-width: 200px;
+}
+
+div.formelm img {
+	vertical-align: middle;
+	margin: 0 5px;
+}
+
+div.formelm-buttons {
+	padding: 10px 0;
+}
+
+div.login-fields {
+    padding: 5px 0;
+}
+
+div.contact-email div {
+    display: block;
+    clear: both;
+}
+
+fieldset.userdata {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.login-fields label#password-lbl,
+.login-fields label#username-lbl {
+	min-width: 100px;
+	display: inline-block;
+}
+
+label#area-categories-lbl, label#area-contacts-lbl, label#area-content-lbl, label#area-newsfeeds-lbl, label#area-weblinks-lbl {
+    margin: 2px 0 0;
+}
+
+.category-name a:link,
+.category-name a:visited,
+.parent-category-name a:link,
+.parent-category-name a:visited {
+	display: inline-block;
+}
+
+/**buttons, inputs**/
+input.button, button.validate, button,
+#djcatalog .djc_producer_items_link span, #djcatalog .djc_atoz a span.btn,  #djcatalog .djc_atoz span.btn {
+	background: #a2a9ab;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 1em;
+    margin: 3px;
+    padding: 3px 5px 4px;
+    vertical-align: middle;
+}
+
+.inputbox, input.validate-password, input.required, textarea, input, select, .formelm input {
+    background: #f7f6f7;
+    border: none;
+    border-left: 1px solid #919090;
+	border-top: 1px solid #919090;
+    font-size: 1em;
+    font-weight: normal;
+    margin: 3px 0;
+    padding: 3px 5px;
+    vertical-align: middle;
+}
+
+input#modlgn-remember {
+    margin: 0 10px 0 0;
+    padding: 0;
+    border: 0;
+    background: none;
+}
+
+input.checkbox {
+	padding: 0;
+	border: none;
+	background: none;
+}
+
+#form-login-username, 
+#form-login-password, 
+#form-login-remember {
+    display: block;
+    overflow: hidden;
+}
+
+#form-login-username label, 
+#form-login-password label, 
+#form-login-remember label {
+	width: 200px;
+	display: inline-block;
+}
+
+.userdata input.button {
+	margin: 10px 0;
+}
+
+/*** email form ***/
+#mailtoForm p {
+    clear: both;
+}
+
+div.formelm {
+    padding: 3px 0;
+}
+
+div.formelm img {
+    margin: 0 10px;
+    vertical-align: middle;
+}
+
+div.formelm input {
+    clear: right;
+}
+
+div.formelm label {
+    clear: left;
+}
+
+div.formelm label, div.formelm-area label {
+    display: inline-block;
+    min-width: 150px;
+}
+
+#mailto-window button {
+    color: #000;
+}
+
+/**page navigation**/
+
+ul.pagenav {
+	clear: both;
+    list-style-type: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+ul.pagenav:after {
+    content: ".";
+    display: block;
+    height: 0;
+    clear: both;
+    visibility: hidden;
+}
+
+ul.pagenav {
+	display: inline-block;
+}
+
+/* Hides from IE-mac \*/ * html ul.pagenav {
+    height: 1%;
+}
+
+ul.pagenav {
+    display: block !important;
+}
+
+ul.pagenav li {
+    display: inline;
+    padding: 0;
+    margin: 0;
+	background: none;
+}
+
+ul.pagenav li a {
+	text-decoration: none;
+    font-weight: bold;
+	vertical-align: middle;
+    padding: 3px 5px;
+    cursor: pointer;   
+	display: block;
+}
+
+ul.pagenav li.pagenav-prev {
+    float: left;
+}
+
+ul.pagenav li.pagenav-next {
+    float: right;
+}
+
+/**pagination**/
+
+div.pagination {
+    margin: 0;
+    padding: 10px 0 0;
+    text-align: center;
+    clear: both;
+}
+
+div.pagination ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+div.pagination li {
+    display: inline;
+    padding: 0;
+    margin: 0 2px;
+	background: none;
+}
+
+.pagenav {
+    padding: 2px;
+}
+
+p.counter {
+    text-align: center;
+	margin: 10px 0;
+}
+
+/**search**/
+fieldset.word, 
+fieldset.phrases, 
+fieldset.only {
+    border: 1px solid #e1e4e5;
+    padding: 10px;
+    margin: 0 0 10px 0;
+}
+
+fieldset.phrases {
+    border: 1px solid #e1e4e5;
+}
+
+fieldset.only {
+    border: 1px solid #e1e4e5;
+}
+
+div.searchintro {
+    font-size: 1em;
+}
+
+fieldset.only legend, 
+fieldset.phrases legend {
+    font-weight: bold;
+}
+
+/****content****/
+div.items-leading {
+    display: inline-block;
+    width: 100%;
+}
+
+div.items-row {
+    display: inline-block;
+    width: 100%;
+}
+
+.row-separator {
+    display: block;
+    width: 100%;
+    height: 1px;
+    margin: 10px 0px;
+    clear: both;
+}
+
+.item-separator {
+	display: block;
+    height: 1px;
+    margin: 0;
+    width: 100%;
+}
+
+.shownocolumns {
+}
+
+.category-desc {
+}
+
+/**blog featured single**/
+div.blog-featured {
+}
+
+div.blog {
+}
+
+div.item-page {
+}
+
+div.category-list {
+}
+
+div.archive {
+}
+
+div.contact-category {
+}
+
+div.search {
+}
+
+div.blog h2, 
+div.item-page h2, 
+div.blog-featured h2 {
+    font-size: 1.3em;
+    font-weight: bold;    
+    margin: 0 0 10px 0;
+    padding: 0;
+}
+
+div.blog h1, 
+div.blog-featured h1, 
+div.item-page h1, 
+div.archive h1, 
+div.contact-category h2, 
+div.categories-list h1, 
+div.category-list h1, 
+div.search h1 {
+    font-size: 1.5em;
+    font-weight: bold;    
+    margin: 0 0 15px 0;
+    padding: 0;
+	color: #FBB802;
+}
+
+div.blog-featured h2 a:link, div.blog-featured h2 a:visited, 
+div.blog h2 a:link, div.blog h2 a:visited, 
+div.item-page h2 a:link, div.item-page h2 a:visited {
+    text-decoration: none;
+}
+
+div.blog-featured h2 a:hover, 
+div.blog h2 a:hover, 
+div.item-page h2 a:hover {
+    text-decoration: underline;
+}
+
+div.contact h2 span.contact-name {
+    font-size: 1.3em;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    padding: 0;
+    display: block;   
+}
+
+div.items-more h3 {
+    font-size: 1.3em;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    padding: 0;
+    display: block;   
+}
+
+div.newsfeed {
+}
+
+div.newsfeed h2.redirect-ltr {
+}
+
+div.newsfeed h2.redirect-ltr a {
+}
+
+.newsflash-title {
+	font-weight: bold;
+}
+
+/**blog layout**/
+.item { 
+	display: block;
+}
+
+.cols-1 {
+    display: block;
+    float: none !important;
+    margin: 0 !important;
+}
+
+.cols-2 .column-1 {
+    float: left;
+    width: 48%;
+}
+
+.cols-2 .column-2 {
+    float: right;
+    width: 48%;
+}
+
+.cols-3 .column-1, 
+.cols-3 .column-2, 
+.cols-3 .column-3 {
+    float: left;
+    width: 31%;
+}
+
+.cols-3 .column-2 {
+	padding: 0 3%;
+}
+
+.cols-4 .column-1, 
+.cols-4 .column-2, 
+.cols-4 .column-3, 
+.cols-4 .column-4 {
+    float: left;
+    width: 23%;
+}
+
+.cols-4 .column-2 {
+	padding: 0 1% 0 2%;
+}
+
+.cols-4 .column-3 {
+	padding: 0 2% 0 1%;
+}
+
+
+.items-more {
+    padding: 10px 0;
+}
+
+.items-more h3 {
+    font-weight: bold;
+    font-size: 1em;
+}
+
+/**single article**/
+ul.actions {
+    margin: 0;
+    padding: 0;
+    text-align: right;
+    width: 100%;
+}
+
+ul.actions li {
+    display: inline;
+    background: none;
+	padding: 0 0 0 5px;
+}
+
+.actions img {
+    border: none;
+    padding: 0 5px;
+}
+
+.article-info {
+    margin: 0 0 10px 0;
+	color: #8E9799;
+}
+
+.article-info-term,
+.archive .article-info dd, 
+.article-info dd {
+	margin: 0;
+	line-height: 15px;
+	font-size: 0.9em;
+}
+
+/**article categories**/
+.categories-list ul {
+   margin: 5px 0px;
+   padding: 0 0 0 20px;
+   list-style: disc;
+}
+
+.categories-list ul li {
+	background: none;
+	padding: 0;
+}
+
+.categories-list h1 {
+}
+
+dl.article-count dt, dl.article-count dd {
+    display: inline;
+    margin: 0;
+}
+
+/**web category list**/
+.weblink-category {
+}
+
+/**archive**/
+fieldset.filters {
+    border: 1px solid #e1e4e5;
+    padding: 10px;
+    margin: 0 0 10px 0;
+}
+
+fieldset.filters legend {
+    font-weight: bold;
+}
+
+ul#archive-items .row0,
+ul#archive-items .row1 {
+	background: none;
+}
+
+ul#archive-items h2 a:link,
+ul#archive-items h2 a:visited {
+	text-decoration: none;
+}
+
+/**contact, article category list**/
+table.category {
+    border-collapse: collapse;
+    border-spacing: 0;
+    margin: 10px 0;
+    width: 100%;
+}
+
+table.category th {
+    background: #a2a9ab;
+    padding: 4px 15px;
+	color: #fff;
+	border-right: 1px solid #fff;
+}
+
+table.category th a {
+    color: #fff;
+}
+
+table.category td {
+    padding: 4px 15px;
+    border-bottom: 1px solid #fff;
+    border-right: 1px solid #fff;
+}
+table.category td a {
+}
+
+table.category tr.cat-list-row0 td, table.category tr.even td {
+    background: none;
+    padding: 4px 15px;
+}
+
+table.category tr.cat-list-row1 td, table.category tr.odd td {
+    background: #edf0f1;
+    padding: 4px 15px;
+}
+
+.cat-children h3 {
+    font-weight: bold;
+    font-size: 1em;
+}
+
+div.contact-form fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+form#contact-form dt, form#contact-form dd, form#contact-form button.button {
+    margin: 0;
+}
+
+form#contact-form textarea {
+}
+
+/**single contact slider**/
+div#contact-slider div.panel h3.title {
+    border: 1px solid #e1e4e5;
+    margin: 0 0 1px 0;
+    padding: 5px 10px;
+  	font-size: 1.1em;
+    background: #f9f9f9;
+    cursor: pointer;
+}
+
+div#contact-slider h3.title.pane-toggler-down a:link,
+div#contact-slider div.panel h3.title.pane-toggler-down a:visited {
+    text-decoration: none;
+}
+
+div#contact-slider .panel h3#basic-details.title.pane-toggler-down a:link,
+div#contact-slider .panel h3#basic-details.title.pane-toggler-down a:visited {
+	text-decoration: none;
+}
+
+div#contact-slider h3.title.pane-toggler a{
+    text-decoration: none;
+    color: #2e2e2e;
+}
+
+div#contact-slider h3.title.pane-toggler a:hover{
+    text-decoration: none;
+}
+
+div.pane-slider {
+}
+
+div.pane-down {
+    padding: 5px !important;
+}
+.contact-email label {
+    min-width: 100px;
+    display: inline-block;
+    padding: 0 0 5px 0;
+}
+
+/**details**/
+
+.img-intro-none,
+.img-fulltext-none {
+	text-align: center;
+	margin-bottom: 10px;
+}
+
+.image-left,
+.img-intro-left,
+.img-fulltext-left {
+	float: left;
+	margin-right: 10px;
+}
+
+.image-right,
+.img-intro-right,
+.img-fulltext-right {
+	float: right;
+	margin-left: 10px;
+}
+
+p.img_caption {
+    background: #f5f5f5;
+	text-align: center;
+	margin: 0 0 10px;
+	padding: 5px;
+}		
+	
+.tip {
+    background: 0 0 #FFFFFF;
+    border: 1px solid #CFCCCC;
+    padding: 10px;
+}
+
+p.readmore a:link, p.readmore a:visited {    
+    display: block;
+    font-size: 1em;
+    font-weight: bold;
+   	padding: 0 0 0 15px;
+}
+
+p.readmore a:hover {
+}
+
+a.readmore {
+}
+
+a.readmore:link, a.readmore:visited {
+    display: block; 
+    font-size: 1em;
+    font-weight: bold;
+   	padding: 0 0 0 15px; 
+}
+
+/************************ plugin page break ******************/
+
+hr.system-pagebreak  {
+	display: block;
+    width: 100%;
+    height: 1px;
+    margin: 15px 0px 15px -10px;
+    clear: both;
+    height: 1px;
+    background: #ebeeef;
+    border: none;
+}
+
+/************************ Presentation Style: pages ******************/
+
+div#article-index { 
+	padding: 10px 5px;
+	float: right;
+    border: solid 1px #e1e4e5;
+    background: #ebeeef;
+    margin: 10px 0 0 10px;
+    width: 150px;
+}
+
+div.pagenavcounter {
+	clear: both;
+	padding: 5px;
+	margin: 0 0 10px 10px;
+	text-align: center;
+	float: right;    
+    width: 152px;
+    background: #e1e4e5;
+    color: #979ea0;
+}
+
+div#article-index h3 { 
+	font-size: 1.1em;
+	font-weight: bold;
+	text-align: center;
+}
+
+div#article-index ul {
+	margin: 5px 0px;
+    padding: 0 0 0 20px;
+}
+
+div#article-index ul li { 
+	list-style: disc;
+	padding: 0;
+	margin: 0;
+	background: none;
+}
+
+div#article-index ul li a:link,
+div#article-index ul li a:visited {
+	text-decoration: none;
+}
+
+div#article-index ul li a:hover {
+	text-decoration: underline;
+}
+
+div#article-index ul li a.active {}
+
+
+
+/************************ Presentation Style: sliders ******************/
+div#sliders.pane-sliders { }
+
+div#sliders div.panel {
+	background: #f9f9f9;
+	border: solid 1px #e1e4e5;
+	margin: 0 0 1px 0;
+}
+
+.panel h3#basic-details.title { 
+	font-size: 1.1em;	
+	background: #eaedee;
+	padding: 5px;
+	margin: 0;
+	border: none;
+    cursor: pointer;
+}
+div#sliders .panel h3.pane-toggler-down{
+	border-bottom: solid 1px #e1e4e5;	
+}
+
+.panel h3#basic-details.title.pane-toggler {  }
+.panel h3#basic-details.title.pane-toggler-down a { }
+
+.panel h3#basic-details.title.pane-toggler-down a:link,
+.panel h3#basic-details.title.pane-toggler-down a:visited {
+	text-decoration: none;
+}
+	
+.panel h3#basic-details.title a { 
+	text-decoration: none; 
+	color: #2e2e2e;
+}
+
+.panel h3#basic-details.title a:hover,
+.panel h3#basic-details.title a:active {
+}
+
+.panel div.pane-slider { 
+	padding: 5px;
+}
+
+.panel div.pane-slider.content {}
+.panel div.pane-slider.content.pane-hide {}
+
+.panel div.pane-slider.content.pane-down { 
+	border: none;
+}
+
+/************************ Presentation Style: tabs ******************/
+
+dl#tabs.tabs { 
+	display: inline-block;
+}
+
+dl.tabs {
+	margin: 0;
+} 
+.tabs dt.tabs {
+	float: left;
+	background: #eaedee;
+	padding: 5px 10px;	
+	border-right: solid 1px #e1e4e5;
+	border-left: solid 1px #e1e4e5;
+	border-top: solid 1px #e1e4e5;
+	margin: 0 1px 0 0;
+	border-radius: 3px 3px 0 0;
+	-moz-border-radius: 3px 3px 0 0; /* Firefox */
+	-webkit-border-radius: 3px 3px 0 0; /* Safari, Chrome */
+	-khtml-border-radius: 3px 3px 0 0; /* Konqueror */
+}
+.tabs dt.tabs.basic-details.open {
+	background: #eaedee;
+}
+
+.tabs dt.tabs.basic-details.closed {}
+
+.tabs dt.tabs.basic-details h3 {
+	margin: 0;
+	font-size: 1.1em;
+	font-weight: bold;
+}
+.tabs dt.tabs.basic-details.open h3 a:link,
+.tabs dt.tabs.basic-details.open h3 a:visited  {
+}
+
+.tabs dt.tabs.basic-details h3 a:link,
+.tabs dt.tabs.basic-details h3 a:visited {
+	text-decoration: none;
+	color: #2e2e2e;
+	display: block;
+}
+
+.tabs dt.tabs.basic-details h3 a:hover {
+}
+
+div.current {}
+dd.tabs { 
+	clear: both;
+	background: #f9f9f9;
+	border: solid 1px #e1e4e5;
+	margin: 0; 
+	padding: 3px 5px;
+	border-radius: 0 3px 3px 3px;
+	-moz-border-radius: 0 3px 3px 3px; /* Firefox */
+	-webkit-border-radius: 0 3px 3px 3px; /* Safari, Chrome */
+	-khtml-border-radius: 0 3px 3px 3px; /* Konqueror */
+}
+div.current dd.tabs {}
+
+/***system messages***/
+/* Unpublished */
+.system-unpublished {
+    background: #E8EDF1;
+    border-bottom: 4px solid #C4D3DF;
+    border-top: 4px solid #C4D3DF;
+}
+
+/* System Messages */
+#system-message {
+    margin-bottom: 10px;
+    padding: 0;
+}
+
+#system-message dt {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#system-message dd {
+     font-weight: bold;
+    margin: 0;
+    text-indent: 0;
+}
+
+#system-message dd ul {
+    border-bottom: 3px solid #84A7DB;
+    border-top: 3px solid #84A7DB;
+    color: #0055BB;
+    list-style: none;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+/* System Standard Messages */
+#system-message dd.message ul {
+    background: none repeat scroll 0 0 #0E4185;
+    border: medium none;
+    color: #FFFFFF;
+    font-size: 1em;
+    font-weight: bold;
+    margin: 0;
+    padding: 15px 10px;
+    text-align: center;
+}
+
+#system-message dd.message ul li {
+    display: inline;
+}
+
+/* System Error Messages */
+#system-message dd.error ul {
+    background: #CE1C13;
+    border: medium none;
+    color: #FFFFFF;
+    font-size: 1em;
+    font-weight: bold;
+    margin: 0;
+    padding: 15px 10px;
+    text-align: center;
+}
+
+#system-message dd.error ul li {
+    display: inline;
+}
+
+/* System Notice Messages */
+#system-message dd.notice ul {
+     background: #0E4185;
+    border: medium none;
+    color: #FFFFFF;
+    font-size: 1em;
+    font-weight: bold;
+    margin: 0;
+    padding: 15px 10px;
+    text-align: center;
+}
+
+#system-message dd.notice ul li {
+    display: inline;
+}
+
+#system-message ul li {
+    background: none;
+    margin-left: 30px;
+}
+
+#outline {
+    margin: 0 auto;
+}

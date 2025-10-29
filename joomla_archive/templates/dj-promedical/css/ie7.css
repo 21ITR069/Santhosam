@@ -1,0 +1,29 @@
+/*--------------------------------------------------------------
+ # Copyright (C) joomla-monster.com
+ # License: http://www.joomla-monster.com/license.html Joomla-Monster Proprietary Use License
+ # Website: http://www.joomla-monster.com
+ # Support: info@joomla-monster.com
+ ---------------------------------------------------------------*/
+
+/*********************** IE7 ONLY ************************/
+
+input.button, button.validate, button {
+      padding: 2px 0 1px;
+}
+
+#jm-bg-right {
+	width: 49.9%;
+}
+
+#djcatalog .djc_filters .djc_filters_in,
+#djcatalog .djc_order .djc_order_in {
+	zoom: 1;
+}
+
+#djcatalog .djc_tabs .nav-tabs > li {
+    display: inline;
+}
+
+#djcatalog.djc_item button#djc_contact_form_button {
+    padding: 0;
+}

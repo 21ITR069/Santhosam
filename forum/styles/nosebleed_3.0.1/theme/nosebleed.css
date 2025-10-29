@@ -1,0 +1,117 @@
+.site-description p {
+	display:none;
+}
+
+.nav-main li a {
+	color:#111111;
+}
+
+li.header {
+	border:1px solid #000000;
+	border-left:none;
+	border-right:none;
+}
+
+.button-first-word {
+	color:#9f0002;
+}
+
+.button:hover span > .button-first-word {
+	color:#760000;
+}
+
+ul.topiclist li.row dd {
+	background:#ebebeb;
+}
+
+ul.topiclist.topics li.row dd.lastpost {
+	background:#e3e3e3;
+}
+
+ul.topiclist li.header {
+	margin-bottom:5px;
+}
+
+dd.redirect {
+	width:440px;
+}
+
+.time {
+	border:1px solid #000000;
+	border-left:0;
+	border-right:0;
+	padding:2px 0;
+	margin-top:10px;
+}
+
+.nb-stats {
+	position:relative;
+	background:#f3f3f3;
+}
+
+.nb-stat-icon {
+	position:absolute;
+	width:50px;
+	height:100%;
+	border-right:1px solid #ffffff;
+	background:url(images/whosonline.gif) no-repeat center center;
+}
+
+.stat-block {
+	border-bottom:1px solid #ffffff;
+	margin-left:50px;
+}
+
+.stat-block h3 {
+	margin-top:0;
+}
+
+fieldset.quick-login {
+	background:#f3f3f3;
+	padding:5px;
+	text-align:center;
+}
+
+.nb-jump {
+	color:#333333;
+}
+
+.button:hover > .nb-jump {
+	color:#760000;
+}
+
+.forum-title {
+	margin:0;
+}
+
+.stat-block.permissions {
+	margin-left:0;
+	text-align:right;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+	.time {
+		margin-left:-5px;
+		margin-right:-5px;
+		padding:2px 5px;
+	}
+	.nb-stats {
+		margin-left:-5px;
+		margin-right:-5px;
+		margin-top:10px;
+	}
+	.nb-stat-icon {
+		display:none;
+	}
+	.stat-block {
+		margin-left:0px;
+	}
+}
+
+@media (max-width: 950px) and (min-width: 701px) {
+	dd.redirect {
+		width:410px;
+	}
+}

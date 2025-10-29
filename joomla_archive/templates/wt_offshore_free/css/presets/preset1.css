@@ -1,0 +1,162 @@
+a {
+  color: #093eb6;
+}
+a:hover {
+  color: #072d85;
+}
+.sp-megamenu-parent >li.active>a,
+.sp-megamenu-parent >li:hover>a {
+  color: #093eb6;
+}
+.sp-megamenu-parent .sp-dropdown li.sp-menu-item >a:hover {
+  background: rgba(0,0,0,0);
+}
+.sp-megamenu-parent .sp-dropdown li.sp-menu-item.active>a {
+  color: #093eb6 !important;
+  background: rgba(0,0,0,0);
+}
+#offcanvas-toggler >i {
+  color: #093eb6;
+}
+#offcanvas-toggler >i:hover {
+  color: #e6e6e6;
+}
+.btn-primary,
+.sppb-btn-primary {
+  background-color: #093eb6;
+  color: #fff;
+}
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active,
+.sppb-btn-primary:hover,
+.sppb-btn-primary:focus,
+.sppb-btn-primary:active {
+  color: #fff;
+  background-color: #072d85;
+  border-color: #020c24;
+}
+.btn-secondary,
+.sppb-btn-secondary {
+  background-color: #0088CC;
+  color: #fff;
+}
+.btn-secondary:hover,
+.btn-secondary:focus,
+.btn-secondary:active,
+.sppb-btn-secondary:hover,
+.sppb-btn-secondary:focus,
+.sppb-btn-secondary:active {
+  color: #fff;
+  background-color: #006699;
+  border-color: #002233;
+}
+.btn-danger,
+.sppb-btn-danger {
+  background-color: #E98D2B;
+  color: #fff;
+}
+.btn-danger:hover,
+.btn-danger:focus,
+.btn-danger:active,
+.sppb-btn-danger:hover,
+.sppb-btn-danger:focus,
+.sppb-btn-danger:active {
+  color: #fff;
+  background-color: #cc7315;
+  border-color: #6f3f0c;
+}
+.btn-info,
+.sppb-btn-info {
+  background-color: #00a4b0;
+  color: #fff;
+}
+.btn-info:hover,
+.btn-info:focus,
+.btn-info:active,
+.sppb-btn-info:hover,
+.sppb-btn-info:focus,
+.sppb-btn-info:active {
+  background-color: #00747d;
+}
+ul.social-icons >li a:hover {
+  color: #093eb6;
+}
+.sp-page-title {
+  background: #f3f3f3;
+}
+.layout-boxed .body-innerwrapper {
+  background: #ffffff;
+}
+.sp-module ul >li >a {
+  color: #677078;
+}
+.sp-module ul >li >a:hover {
+  color: #093eb6;
+}
+.sp-module .latestnews >div >a {
+  color: #677078;
+}
+.sp-module .latestnews >div >a:hover {
+  color: #093eb6;
+}
+.sp-module .tagscloud .tag-name:hover {
+  background: #093eb6;
+}
+.sp-simpleportfolio .sp-simpleportfolio-filter > ul > li.active > a,
+.sp-simpleportfolio .sp-simpleportfolio-filter > ul > li > a:hover {
+  background: #093eb6;
+  color: #fff;
+}
+.search .btn-toolbar button {
+  background: #093eb6;
+}
+.post-format {
+  background: #093eb6;
+}
+.voting-symbol span.star.active:before {
+  color: #093eb6;
+}
+.sp-rating span.star:hover:before,
+.sp-rating span.star:hover ~ span.star:before {
+  color: #072d85;
+}
+.entry-link,
+.entry-quote {
+  background: #093eb6;
+}
+blockquote {
+  border-color: #093eb6;
+}
+.carousel-left:hover,
+.carousel-right:hover {
+  background: #093eb6;
+}
+#sp-footer {
+  background: #093eb6;
+}
+.sp-comingsoon body {
+  background-color: #093eb6;
+}
+.pagination>li>a,
+.pagination>li>span {
+  color: #677078;
+}
+.pagination>li>a:hover,
+.pagination>li>a:focus,
+.pagination>li>span:hover,
+.pagination>li>span:focus {
+  color: #677078;
+}
+.pagination>.active>a,
+.pagination>.active>span {
+  border-color: #093eb6;
+  background-color: #093eb6;
+}
+.pagination>.active>a:hover,
+.pagination>.active>a:focus,
+.pagination>.active>span:hover,
+.pagination>.active>span:focus {
+  border-color: #093eb6;
+  background-color: #093eb6;
+}

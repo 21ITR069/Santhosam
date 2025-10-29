@@ -1,0 +1,1 @@
+[15-Jul-2025 12:06:55 UTC] PHP Warning:  Undefined variable $block_editor_context in /home2/parentc3/public_html/website_c2d85a41/wp-content/plugins/bluehost-wordpress-plugin/vendor/newfold-labs/wp-module-onboarding/includes/WP_Admin.php on line 292

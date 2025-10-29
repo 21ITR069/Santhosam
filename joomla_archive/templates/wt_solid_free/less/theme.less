@@ -1,0 +1,296 @@
+// Copyright (C) YOOtheme GmbH, YOOtheme Proprietary Use License (http://www.yootheme.com/license) */
+
+@import "uikit/uikit.less";
+
+
+// ========================================================================
+// Warp theme
+// ========================================================================
+
+@utility-container-max-width:                   980px;
+@utility-container-large-max-width:             1200px;
+@theme-body-background:                         #fff;
+
+@theme-navbar-container-height:                 @navbar-nav-height; // 100px (navbar.less)
+@theme-navbar-container-sticky-height:          (@theme-navbar-container-height + (@global-grid-gutter-large * 2)); // 100 + 2*40 = 180px
+@theme-navbar-container-height-small:           80px; // navbar height for small view ports
+@theme-navbar-container-sticky-height-small:    (@theme-navbar-container-height-small + (@global-grid-gutter-small * 2)); // 80 + 2*15 = 110px
+@theme-footer-height:                           60px;
+@theme-footer-padding-vertical:                 45px;
+@theme-footer-padding-large-vertical:           95px;
+@theme-footer-totop-color:                      fade(@global-secondary-color, 60%);
+
+
+// Theme Layout
+// ==========================================================================
+
+html { overflow-y: scroll; }
+
+body { background: @theme-body-background; }
+
+// Document height for desktop devices
+.uk-notouch body { min-height: 100vh; }
+
+//
+// Blocks & Container
+//
+
+
+
+.tm-block-toolbar {
+    position: relative;
+    z-index: 9999;
+    background-color: #ffffff;
+    border-bottom: 1px solid #ededf0;
+}
+.tm-block-toolbar .tm-toolbar-container {
+  min-height: 50px;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-flex-align: center;
+  -webkit-align-items: center;
+  align-items: center;
+  -ms-flex-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+#tm-header {
+  position: relative;
+}
+//
+// Navbar
+//
+.tm-navbar-sticky .tm-navbar {
+	background: rgba(255, 255, 255, 0.9) !important;
+}
+// Sticky placeholder
+.uk-sticky-placeholder {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 4;
+}
+
+.tm-navbar .tm-navbar-container {
+    box-sizing: border-box;
+    position: relative;
+    min-height: @theme-navbar-container-height;
+}
+
+.tm-navbar-left,
+.tm-navbar-right {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+}
+
+.tm-navbar-left{ left: @utility-container-padding-horizontal; }
+.tm-navbar-right { right: @utility-container-padding-horizontal; }
+
+// Navbar gutter for small view ports
+@media (max-width: @breakpoint-small-max) {
+    .tm-navbar .tm-navbar-container { min-height: @theme-navbar-container-height-small; }
+    .tm-navbar-centered .tm-navbar-container { min-height: 100%; }
+
+}
+
+
+//
+// Main
+//
+
+// Adding margin to main-top and main-bottom container
+.tm-main > :nth-child(n+2) { margin-top: @global-grid-gutter; }
+
+// Large view ports
+@media (min-width: @breakpoint-large-max) {
+
+    .tm-main > :nth-child(n+2) { margin-top: @global-grid-gutter-large; }
+
+}
+
+
+
+//
+// Footer
+//
+.footer-info {
+  background: #292929;
+  .uk-panel-title {
+    color: @global-contrast-color;
+  }
+  .uk-nav > li > a {
+    padding: 6px 5px;
+  }
+}
+.tm-block-footer {
+    box-sizing: border-box;
+    background: @global-footer-background;
+    border-top: @block-border-width solid @block-secondary-border;
+}
+
+.tm-footer {
+    position: relative;
+    min-height: @theme-footer-height;
+    a {
+      color: @global-color;
+      &:hover {
+        color: @global-heading-color;
+      }
+    }
+}
+
+@media (min-width: @breakpoint-medium) {
+
+    .tm-footer-left,
+    .tm-footer-right {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+    }
+
+    .tm-footer-left{ left: 0; }
+    .tm-footer-right { right: 0; }
+
+}
+
+// Footer on small view ports
+@media (max-width: @breakpoint-small-max) {
+
+    .tm-footer { display: block; }
+
+    .tm-footer > div:not(:first-child) { margin-top: @global-grid-gutter; }
+
+    .tm-footer > div {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .tm-footer > div > .uk-panel .uk-flex {
+        -ms-flex-pack: center;
+        -webkit-justify-content: center;
+        justify-content: center;
+    }
+
+
+}
+
+// Footer Totop scroller (Warp Option)
+.tm-footer .tm-totop-scroller {
+    position: absolute;
+    display: inline-block;
+    top: 10px;
+    background: #333;
+    width: 45px;
+    height: 42px;
+    line-height: 42px;
+    text-align: center;
+    text-decoration: none;
+
+    // Icon
+    &::before {
+        content: "\f077";
+        color: @theme-footer-totop-color;
+        font-family: "FontAwesome";
+        font-size: @global-font-size;
+        -webkit-transition: @global-transition;
+        transition: @global-transition;
+    }
+
+    // Hover
+    &:hover::before { color: @global-heading-color }
+
+    // Click
+    &:focus::before,
+    &:active::before { color: @global-heading-color }
+
+}
+
+//
+// Blog Article
+//
+
+.tm-article-blog {
+
+    // Blog image large (not left or right aligned)
+    .tm-article-image-large { max-height: 360px; }
+
+    // Spacing to each other
+    + .tm-article-blog {
+        margin-top: @global-margin-large;
+        padding-top: @global-margin-large;
+    }
+
+    // Title
+    .tm-article-blog .tm-article-title {
+        margin-top: @global-margin-small;
+        margin-bottom: @global-margin-large;
+    }
+
+    // Meta
+    .tm-article-blog .tm-article-meta { margin-bottom: @global-margin-small; }
+
+}
+
+// Blog style on medium to large view ports
+@media (min-width: @breakpoint-small-max) {
+
+    // Content
+    .tm-article-blog .tm-article-content { padding: @global-margin @global-margin-extra-large 0 @global-margin-extra-large; }
+
+    // Tags
+    .tm-article-blog .tm-article-tags { padding: @global-margin @global-margin-extra-large 0 @global-margin-extra-large; }
+
+    // Spacing to each other
+    .tm-article-blog + .tm-article-blog {
+        margin-top: @global-margin-extra-large;
+        padding-top: @global-margin-extra-large;
+    }
+
+    .tm-article-blog .tm-socialbuttons { padding: @global-margin @global-margin-extra-large 0 @global-margin-extra-large; }
+
+}
+
+// Adding a different margin to 'uk-pagination'
+.uk-grid + .uk-pagination { margin-top: @global-margin-large; }
+
+//
+// Hide / Show page title for WordPress (Warp Option)
+//
+
+.tm-page-title-false .tm-content > .uk-article > .uk-article-title { display: none; }
+
+
+// Misc
+// ==========================================================================
+
+//
+// Error
+//
+
+.tm-error-icon { font-size: 250px; }
+
+.tm-error-headline { font-size: 100px; }
+
+//
+// Offline
+//
+
+.tm-offline { width: 300px; }
+
+.tp-simpleresponsive >ul li {
+    list-style: none;
+    /* position: absolute !important; */
+    visibility: hidden;
+    z-index: 1 !important;
+}
+
+.su-switcher .su-swt-filter {
+  z-index: 1;
+}
+#name, #email, #subject, textarea#message, #sccaptcha, #sp_qc_submit {
+    width: 100%;
+}

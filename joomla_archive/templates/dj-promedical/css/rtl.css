@@ -1,0 +1,687 @@
+/*--------------------------------------------------------------
+ # Copyright (C) joomla-monster.com
+ # License: http://www.joomla-monster.com/license.html Joomla-Monster Proprietary Use License
+ # Website: http://www.joomla-monster.com
+ # Support: info@joomla-monster.com
+ ---------------------------------------------------------------*/
+/*********************** FOR RTL LANGUAGES ************************/
+
+/** details.css **/
+
+#jm-topmod div.search label {
+	margin: 0 8px 0 0;
+}
+
+#jm-topmod div.search input.button {	
+    margin: 0 8px 0 0;
+}
+
+#jm-topmod div.search .inputbox {
+    margin: 0 8px 0 0;
+}
+
+#jm-pathway .showHere {
+	padding: 0 0 0 10px;
+	display: inline-block;
+}
+
+#jm-pathway h3 {
+	float: right;
+	padding: 0 0 0 10px;
+}
+
+#jm-pathway div.breadcrumbs a:link,
+#jm-pathway div.breadcrumbs a:visited {
+	display: inline-block;
+}
+
+#jm-stylearea img {
+	margin: 0 5px 0 0;
+}
+
+/** editor.css **/
+
+a.readon {
+	padding: 0 15px 0 0; 
+}
+
+p.green {
+    padding: 0 10px 0 0;
+    border-left: none;
+    border-right: 4px solid #79b606;
+}
+
+p.blue {
+   	padding: 0 10px 0 0;
+   	border-left: none;
+    border-right: 4px solid #008cc1;
+}
+
+p.red {
+    padding: 0 10px 0 0;
+    border-left: none;
+    border-right: 4px solid #DB261D;
+}
+
+p.yellow {
+    padding: 0 10px 0 0;
+    border-left: none;
+    border-right: 4px solid #fbb802;
+}
+
+p.grey {
+    padding: 0 10px 0 0;
+    border-left: none;
+    border-right: 4px solid #e6e6e6;
+}
+ 
+p.dark1 {
+	border-left: none;
+	border-right: solid 4px #018dc2;
+}
+
+p.dark2 {
+	border-left: none;
+	border-right: solid 4px #fbb802;
+}
+
+.quote, blockquote {
+    background: url(../images/quote_RTL.png) top left no-repeat;
+    padding: 5px 40px 0 10px;
+}
+
+ul.linked li a:link, ul.linked li a:visited {
+	background: url(../images/list_link_RTL.png) no-repeat 100% 7px;
+	padding: 0 15px 0 0;
+}
+
+ul.linked li a:hover {
+	background: url(../images/list_link_h_RTL.png) no-repeat 100% 7px;
+	padding: 0 17px 0 0;
+}
+
+ul.square li {
+	padding: 0 12px 0 0;
+	margin: 0 3px 0 0;
+}
+
+/** modules.css **/
+
+#jm-content-bottom .rowcount_2 .content-bottom-in {
+    float: right;
+}
+
+#jm-content-bottom .content-bottom-in.content-bottom-row-last .content-bottom-bg{
+    background: none;
+    padding: 20px 15px 0 0;
+}
+
+#jm-content-bottom .content-bottom-in.content-bottom-row-first .content-bottom-bg{
+    padding: 20px 0 0 15px;
+}
+
+#jm-content-bottom .content-bottom-bg {	
+	background: url(../images/module_sep.png) top left repeat-y;
+}
+
+#jm-bottom1 .rowcount_2 .bottom1-in {
+    float: right;
+}
+
+#jm-bottom1 .rowcount_3 .bottom1-in {
+    float: right;
+}
+
+#jm-bottom2 .rowcount_2 .bottom2-in {
+    float: right;
+}
+
+#jm-bottom2 .rowcount_3 .bottom2-in {
+    float: right;
+}
+
+#jm-bottom2 .rowcount_4 .bottom2-in {
+    float: right;
+}
+
+#jm-bottom2 .rowcount_5 .bottom2-in {
+    float: right;
+}
+
+#jm-bottom2 .bottom2-bg {
+	background: url(../images/module_sep.png) top left repeat-y;
+}
+
+#jm-bottom-menu .jm-moduletable h3.jm-mod-title, #jm-bottom-menu .jm-moduletable .jm-mod-content {
+	float: right;
+}
+
+#jm-bottom-menu .jm-moduletable h3.jm-mod-title {
+	margin: 0 0 0 10px;
+}
+
+/** layout  **/ 
+
+#jm-bg-right {
+	margin: 86px 50% 0 0;
+}
+
+#jm-logo-sitedesc {
+	float: right;
+	padding: 25px 10px 10px 0;
+}
+
+#jm-top-right {
+	float: left;
+}
+
+#jm-fontswitcher {	
+	float: left;
+}
+
+#jm-topmod-in {
+	float: left;
+}
+
+#jm-header-mod {
+	float: right;
+}
+
+#jm-header {
+	float: left;
+}
+
+#jm-left {
+	float: right;
+}
+
+#jm-right {
+	float: right;
+}
+
+#jm-container.scheme_3 {
+	background: url(../images/bg-scheme_RTL.png) top center repeat-y;
+}
+
+#jm-container.scheme_2.noleft {
+	background: url(../images/bg-scheme-noleft_RTL.png) top center repeat-y;
+}
+
+#jm-container.scheme_2.noright {
+	background: url(../images/bg-scheme-noright_RTL.png) top center repeat-y;
+}
+
+#jm-container.scheme_3 #jm-content {
+	float: right;
+}
+
+#jm-container.scheme_2 #jm-content.first {
+	float: right;
+}
+
+#jm-container.scheme_2 #jm-content.second {
+	float: right;
+}
+
+#jm-footer-l {
+	float: right;
+}
+
+#jm-footer-r {
+	float: left;
+	text-align: left;
+}
+
+/** menus.css **/
+
+ul.menu li a:link, 
+ul.menu li a:visited, 
+ul.menu li span.separator {
+	background: url(../images/menu_li_RTL.png) 100% 12px no-repeat;
+	margin: 0 10px 0 0;
+	padding: 5px 15px 5px 0;
+}
+
+ul.menu li ul {
+    padding: 0 0 0 5px;
+}
+
+ul.menu li ul li {
+    padding: 0 25px 0 0;
+}
+
+ul.menu li ul li ul li{
+    padding: 0 15px 0 0;
+}
+
+ul.menu li ul li a:link, 
+ul.menu li ul li a:visited, 
+ul.menu li ul li.active a, 
+ul.menu li ul li.active li a, 
+ul.menu li ul li.active li li a, 
+ul.menu li ul li.active li li li a {
+   	padding: 3px 15px 3px 0;
+	background: url(../images/menu_li_RTL.png) 100% 10px no-repeat;
+}
+
+#jm-topmod ul li{
+	float: right;
+}
+
+#jm-bottom-menu ul li{
+	margin: 0 0 0 10px;
+	float: right;
+}
+
+#jm-bottom-menu ul li a {
+    padding: 0 10px 0 0;
+    border-left: none;
+    border-right: solid 1px #8e9799;
+
+}
+
+/** reset.css **/
+
+ul li {
+    padding: 0 12px 0 0;
+}
+
+/** template.css **/
+
+div.registration form#member-registration fieldset dt, 
+div.profile form#member-profile fieldset dt,
+div.profile fieldset#users-profile-core dt,
+div.profile fieldset#users-profile-custom dt,
+div.profile-edit form#member-profile fieldset dt, 
+div.remind fieldset dt, 
+div.reset fieldset dt {
+    float: right;
+}
+
+input#modlgn-remember {
+    margin: 0 0 0 10px;
+}
+
+div.formelm input {
+    clear: left;
+}
+
+div.formelm label {
+    clear: right; 
+}
+
+.inputbox, input.validate-password, input.required, textarea, input, select, .formelm input {
+    border-left: none;
+    border-right: 1px solid #919090;
+}
+
+ul.pagenav li.pagenav-prev {
+    float: right;
+}
+
+ul.pagenav li.pagenav-next {
+    float: left;
+}
+
+a.pagenav,
+span.pagenav {
+	display: inline-block;
+}
+
+div.pagination li span, div.pagination li a {
+    display: inline-block;
+}
+
+.cols-2 .column-1 {
+    float: right;
+}
+
+.cols-2 .column-2 {
+    float: left;
+}
+
+.cols-3 .column-1, 
+.cols-3 .column-2, 
+.cols-3 .column-3 {
+    float: right;
+}
+
+.cols-4 .column-1, 
+.cols-4 .column-2, 
+.cols-4 .column-3, 
+.cols-4 .column-4 {
+    float: right;
+}
+
+.cols-4 .column-2 {
+	padding: 0 2% 0 1%;
+}
+
+.cols-4 .column-3 {
+	padding: 0 1% 0 2%;
+}
+
+ul.actions {
+    text-align: left;
+	float: left;
+}
+
+ul.actions li {
+	padding: 0 5px 0 0;
+}
+
+.categories-list ul {
+   padding: 0 20px 0 0;
+}
+
+table.category td {
+    border-left: 1px solid #fff;
+    border-right: none;
+}
+
+p.readmore a:link, p.readmore a:visited {    
+    padding: 0 15px 0 0;
+}
+
+a.readmore:link, a.readmore:visited {
+	padding: 0 15px 0 0;
+}
+
+hr.system-pagebreak  {
+    margin: 15px -10px 15px 0;
+}
+
+div#article-index{
+    float: left;
+    margin: 10px 10px 0 0;
+}
+
+div.pagenavcounter{
+    float: left;
+    margin: 0 10px 10px 0;
+}
+
+div#article-index ul {
+    padding: 0 20px 0 0;
+}
+
+.tabs dt.tabs {	
+    float: right;
+	margin: 0 0 0 1px;
+}
+
+dd.tabs {
+    border-radius: 3px 0 3px 3px;
+	-moz-border-radius: 3px 0 3px 3px; /* Firefox */
+	-webkit-border-radius: 3px 0 3px 3px; /* Safari, Chrome */
+	-khtml-border-radius: 3px 0 3px 3px; /* Konqueror */
+}
+
+#system-message ul li {
+    background: none;
+    margin-left: 0;
+    margin-right: 30px;
+}
+
+/** djmenu.css **/
+
+.dj-main li.dj-up {
+	float: right;
+}
+
+.dj-main li a.dj-up_a {
+	float:right; 
+}
+
+.dj-main li a.dj-up_a span {
+    float: right;  
+}
+
+.dj-main li a.dj-up_a span.dj-drop {
+   float: right; 
+}
+
+.dj-main li a.dj-up_a span span.image-title {
+	padding: 0 5px 0 0;
+}
+
+.dj-main li:hover ul.dj-submenu {
+    left: auto;
+    right: 0; 	
+}
+
+.dj-main li:hover ul.dj-submenu li {
+	float:right; 	
+	padding: 0 10px 0 0;
+}
+
+.dj-main li:hover ul.dj-submenu li a {
+	text-align: right;
+}
+
+.dj-main li ul.dj-submenu li a.dj-more {
+     background: url(../images/submenu_arrow_RTL.png) 10px center no-repeat;
+}
+
+.dj-main li:hover ul.dj-submenu li a.dj-more-active {
+   background: url(../images/submenu_arrow_RTL.png) 10px center no-repeat;
+}
+
+.dj-main li:hover li:hover ul, 
+.dj-main li:hover li:hover li:hover ul, 
+.dj-main li:hover li:hover li:hover li:hover ul, 
+.dj-main li:hover li:hover li:hover li:hover li:hover ul {
+    left: auto;	
+    right: 226px;
+}
+
+.dj-main ul, 
+.dj-main li:hover ul ul, 
+.dj-main li:hover li:hover ul ul, 
+.dj-main li:hover li:hover li:hover ul ul, 
+.dj-main li:hover li:hover li:hover li:hover ul ul {
+    left: auto;
+	right: 0;
+}
+
+.dj-main li:hover li:hover li a.dj-more, 
+.dj-main li:hover li:hover li:hover li a.dj-more, 
+.dj-main li:hover li:hover li:hover li:hover li a.dj-more {
+    background: url(../images/submenu_arrow_RTL.png) 10px center no-repeat;
+}
+
+/** djmenu_fx.css **/
+.dj-main li.dj-up {
+	float: right;	
+}
+
+.dj-main li a.dj-up_a {
+	float: right; 	
+}
+
+.dj-main li a.dj-up_a span {
+  	float: right; 
+}
+
+.dj-main li a.dj-up_a span.dj-drop {
+	float: right; 
+}
+
+.dj-main li a.dj-up_a span span.image-title {
+	padding: 0 5px 0 0;
+}
+
+.dj-main li.hover ul.dj-submenu {
+	left: auto;
+	right: 0;
+}
+
+.dj-main li.hover ul.dj-submenu li {    
+	float: right; 
+	padding: 0 10px 0 0;
+}
+
+.dj-main li.hover ul.dj-submenu li a {
+	text-align: right;
+}
+
+.dj-main li ul.dj-submenu li a.dj-more {
+	background: url(../images/submenu_arrow_RTL.png) 10px center no-repeat;
+}
+
+.dj-main li.hover ul.dj-submenu li a.dj-more-active {
+	 background: url(../images/submenu_arrow_RTL.png) 10px center no-repeat;
+}
+
+.dj-main li.hover li.hover ul, 
+.dj-main li.hover li.hover li.hover ul, 
+.dj-main li.hover li.hover li.hover li.hover ul, 
+.dj-main li.hover li.hover li.hover li.hover li.hover ul {
+	left: auto;
+	right: 226px; 	
+}
+
+.dj-main ul, 
+.dj-main li.hover ul ul, 
+.dj-main li.hover li.hover ul ul, 
+.dj-main li.hover li.hover li.hover ul ul, 
+.dj-main li.hover li.hover li.hover li.hover ul ul {
+     left: auto;
+     right: 0;  
+}
+
+.dj-main li.hover li.hover li a.dj-more, 
+.dj-main li.hover li.hover li.hover li a.dj-more, 
+.dj-main li.hover li.hover li.hover li.hover li a.dj-more {
+	background:  url(../images/submenu_arrow_RTL.png) 10px center no-repeat;
+}
+
+/** djslider **/
+
+.djslider {
+	direction: ltr;
+}
+
+/** djcatalog **/
+
+.djf_mod .djf_gal {
+    float: right;
+}
+
+.djf_mod .djf_img {
+    float: right;
+}
+
+.djf_mod .djf_pag {
+	float: left;
+}
+
+.djf_mod .djf_pag span.button {
+	display: inline-block;
+	line-height: 16px;
+	margin: 0 0 0 4px;
+}
+
+#djcatalog .djc_category_info a:link, 
+#djcatalog .djc_category_info a:visited,
+#djcatalog .djc_producer_info a:link,
+#djcatalog .djc_producer_info a:visited,
+#djcatalog .djc_price span,
+div.mod_djc_items .djc_category_info a:link,
+div.mod_djc_items .djc_category_info a:visited, 
+div.mod_djc_items .djc_producer_info a:link,
+div.mod_djc_items .djc_producer_info a:visited, 
+div.mod_djc_items .djc_price span {
+	display: inline-block;
+}
+
+#djcatalog .djc_tabs .nav-tabs > li {
+    margin: 0 0 0 5px;
+}
+
+#djcatalog .djc_filter_list li, 
+#djcatalog .djc_filter_search li, 
+#djcatalog .djc_order_buttons li {
+    float: right;
+    margin: 0 0 0 10px;
+}
+
+.djf_text a.btn,
+div.mod_djc_item .djc_readon a:link,
+div.mod_djc_item .djc_readon a:visited {
+    padding: 0 15px 0 0;
+}
+
+#djcatalog .djc_subcategories_grid .djc_subcategory {
+    float: right;
+}
+
+#djcatalog .djc_subcategories_grid .djc_subcategory_col_first .djc_subcategory_bg {
+    margin-left: 2px;
+	margin-right: 0;
+}
+
+#djcatalog .djc_subcategories_grid .djc_subcategory_col_last  .djc_subcategory_bg {
+	margin-right: 2px;
+    margin-left: 0;
+}
+
+#djcatalog .djc_items .djc_item, 
+#djcatalog .djc_related_items .djc_item {
+    float: right;
+}
+
+#djcatalog .djc_item_col_first .djc_item_bg {
+    margin-left: 2px;
+	margin-right: 0;
+}
+
+#djcatalog .djc_item_col_last .djc_item_bg {
+	margin-right: 2px;
+    margin-left: 0;
+}
+
+#djcatalog .djc_items .djc_image, 
+#djcatalog .djc_related_items .djc_image {
+    float: right;
+    margin: 0 0 10px 10px;
+}
+
+#djcatalog .djc_items .djc_item .djc_featured_image, 
+#djcatalog .featured_item .djc_featured_image {
+    right: auto;
+    left: 4px;
+}
+
+#djcatalog .djc_images {
+    float: left;
+    margin-left: 0;
+    margin-right: 20px;
+}
+
+#djcatalog .djc_thumbnail {
+    float: right;
+}
+
+#djcatalog.djc_item .djc_featured_image {
+    float: right;
+    margin: 0 0 0 4px;
+}
+
+#djcatalog .djc_atoz ul li {
+    float: right;
+}
+
+.addthis_toolbox {
+    float: right;
+    direction: ltr;
+}
+
+ .djc_comments .fb-comments iframe {   
+    position: relative !important;
+}
+
+.djf_mod .djf_gal .djc_col {
+    float: right;
+    padding: 0 0 3px 3px;
+}

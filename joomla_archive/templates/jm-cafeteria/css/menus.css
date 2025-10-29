@@ -1,0 +1,80 @@
+/*--------------------------------------------------------------
+# Copyright (C) joomla-monster.com
+# License: http://www.joomla-monster.com/license.html Joomla-Monster Proprietary Use License
+# Website: http://www.joomla-monster.com
+# Support: info@joomla-monster.com
+---------------------------------------------------------------*/
+
+/*********************** MENUS STYLES ***********************/
+
+/** default module menu **/
+
+ul.menu {
+    margin: 0;
+}
+
+ul.menu li {   
+    padding: 0;
+	margin: 0;
+    background: none !important;     
+}
+
+ul.menu li a:link, 
+ul.menu li a:visited, 
+ul.menu li span.separator {
+    display: block;
+	padding: 5px 0 5px 20px; 
+    text-decoration: none;
+	background: url(../images/li.png) left center no-repeat;
+    color: #727171;
+	text-shadow: none;
+}
+
+ul.menu li img,
+ul.menu li span.image-title {
+	vertical-align: middle;
+}
+
+ul.menu li span.image-title {
+	margin: 0 0 0 10px;
+}
+
+/********* Second level ********/
+
+ul.menu li ul {
+    margin: 0;
+}
+
+ul.menu li ul li {
+	margin: 0;
+    padding: 0 0 0 20px;
+}
+
+ul.menu li ul li a:link, 
+ul.menu li ul li a:visited, 
+ul.menu li ul li.active a, 
+ul.menu li ul li.active li a, 
+ul.menu li ul li.active li li a, 
+ul.menu li ul li.active li li li a {
+    display: block;
+   	padding: 5px 0 5px 20px;
+    margin: 0;
+	background: url(../images/li.png) left center no-repeat;
+    color: #727171;
+}
+
+ul.menu li ul li a:hover,
+ul.menu li ul li li a:hover,
+ul.menu li ul li li li a:hover,
+ul.menu li ul li li li li a:hover,
+ul.menu li ul li li li li li a:hover {
+	background: url(../images/li.png) left center no-repeat;
+}
+
+ul.menu li ul li.active a, 
+ul.menu li ul li li.active a,
+ul.menu li ul li li li.active a, 
+ul.menu li ul li li li li.active a, 
+ul.menu li ul li li li li li.active a {
+	background: url(../images/li.png) left center no-repeat;
+}

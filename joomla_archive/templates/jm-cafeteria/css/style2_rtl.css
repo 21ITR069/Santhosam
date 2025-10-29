@@ -1,0 +1,224 @@
+/*--------------------------------------------------------------
+# Copyright (C) joomla-monster.com
+# License: http://www.joomla-monster.com/license.html Joomla-Monster Proprietary Use License
+# Website: http://www.joomla-monster.com
+# Support: info@joomla-monster.com
+---------------------------------------------------------------*/
+
+/*********************** GREEN STYLES ***********************/
+
+/** djmenu **/
+
+.dj-main li a.dj-up_a {
+	text-shadow: 1px 1px 0 #877d7b;
+}
+
+.dj-main li.hover a.dj-up_a, 
+.dj-main li.active a.dj-up_a {
+	text-shadow: 1px 1px 0 #6e803c;
+}
+
+.dj-main li.hover a.dj-up_a span, 
+.dj-main li.active a.dj-up_a span {
+	background: #89a748 url(../images/green/djmenu_hover.png) repeat-x top left;
+	-webkit-box-shadow: inset 1px 1px 0px 0px #d2de9d;
+	-moz-box-shadow: inset 1px 1px 0px 0px #d2de9d;
+	box-shadow: inset 1px 1px 0px 0px #d2de9d; 
+	border: 1px solid #89a748;
+}
+
+.dj-main li.hover ul.dj-submenu {
+	background: #89a748;
+}
+
+.dj-main li.hover ul.dj-submenu li a {
+	text-shadow: 1px 1px 0 #6e803c;
+}
+
+.dj-main li.hover ul.dj-submenu li a:hover, 
+.dj-main li ul.dj-submenu li a.active, 
+.dj-main li ul.dj-submenu li li a.active, 
+.dj-main li ul.dj-submenu li li li a.active {
+	color: #eaffc4;
+}
+
+.dj-main li.hover ul.dj-submenu li a.dj-more:hover {
+	 color: #eaffc4;
+}
+
+.dj-main li.hover ul.dj-submenu li a.dj-more-active {
+	 color: #eaffc4;
+}
+
+.dj-main li.hover li.hover ul, 
+.dj-main li.hover li.hover li.hover ul, 
+.dj-main li.hover li.hover li.hover li.hover ul, 
+.dj-main li.hover li.hover li.hover li.hover li.hover ul {
+	background: #89a748;
+}
+
+.dj-main li.hover li.hover a.dj-more, 
+.dj-main li.hover li.hover li.hover a.dj-more, 
+.dj-main li.hover li.hover li.hover li.hover a.dj-more, 
+.dj-main li.hover li.hover li.hover li.hover li.hover a.dj-more {
+	color: #eaffc4;
+}
+
+/** details **/
+
+.newsflash .newsflash-title {
+	color: #93ae4f;
+}
+
+a.readmore {
+	background: url(../images/green/readmore_rtl.png) no-repeat left center;
+}
+
+/** editor **/
+
+a.readon:link,
+a.readon:visited {
+	background: url(../images/green/readmore_rtl.png) no-repeat left center;
+}
+
+/** menu **/
+
+ul.menu li a:hover {
+    color: #93ae4f;
+}
+
+ul.menu li.active a {
+    color: #93ae4f;
+}
+
+ul.menu li ul li a:hover,
+ul.menu li ul li li a:hover,
+ul.menu li ul li li li a:hover,
+ul.menu li ul li li li li a:hover,
+ul.menu li ul li li li li li a:hover {
+    color: #93ae4f;
+}
+
+ul.menu li ul li.active a, 
+ul.menu li ul li li.active a,
+ul.menu li ul li li li.active a, 
+ul.menu li ul li li li li.active a, 
+ul.menu li ul li li li li li.active a {
+    color: #93ae4f;
+}
+
+/** modules **/
+
+.jm-module h3.jm-title {
+	background: #677A38 url(../images/jm-title-bg.png) repeat;
+	text-shadow: 1px 1px 0 #333d1c;
+}
+
+.jm-module.light h3.jm-title {
+	background: #93ae4f url(../images/jm-title-bg.png) repeat;
+	text-shadow: 1px 1px 0 #404c22;
+}
+
+.jm-module.blank h3.jm-title,
+.jm-module.stripe h3.jm-title {
+	color: #677A38;
+}
+
+.djslider .slide-desc-text .slide-title {
+	color: #677A38;
+}
+
+.djslider .slide-desc-text .slide-title a:link,
+.djslider .slide-desc-text .slide-title a:visited {
+	color: #677A38;
+}
+
+.djf_text a.btn,
+.djc_readon a:link,
+.djc_readon a:visited {
+	background: url(../images/green/readmore_rtl.png) no-repeat left center;
+}
+
+.djc_items .djc_readon a:link,
+.djc_items .djc_readon a:visited {
+    background: #93ae4f;
+}
+
+.djc_items .djc_readon a:hover {
+    background: #677A38;
+}
+
+.djf_mod .djf_pag span.button {
+    background: #93ae4f;
+}
+
+.djf_mod .djf_pag span.active {
+    background: #677A38;
+}
+
+.djf_mod .djf_pag span:hover  {
+	background: #677A38;
+}
+
+#djcatalog .djc_price span {
+  	color: #677A38;
+}
+
+/** reset **/
+#djcatalog .djc_contact_form fieldset legend,
+h1, h2, h3, h4, h5, h6 {
+	color: #677A38;
+}
+
+a:link, a:visited {
+	color: #93ae4f;
+}
+
+/** template **/
+
+input.button, button.validate, button,
+#djcatalog .djc_producer_items_link span, #djcatalog .djc_atoz a span.btn,  #djcatalog .djc_atoz span.btn {		
+	background: #93ae4f;
+}
+
+input.button:hover, button.validate:hover, button:hover,
+#djcatalog .djc_producer_items_link span:hover, #djcatalog .djc_atoz a span.btn:hover, #djcatalog .djc_atoz span.btn {
+    background: #677A38;
+}
+
+div.pagination ul li span {
+    background: #677A38;
+}
+
+div.pagination ul li a:link,
+div.pagination ul li a:visited {
+	background: #93ae4f;
+}
+
+div.pagination ul li a:hover  {
+	background: #677A38;
+}
+
+div.pagination ul li.pagination-start span,
+div.pagination ul li.pagination-prev span,
+div.pagination ul li.pagination-next span, 
+div.pagination ul li.pagination-end span {
+	background: #93ae4f;
+}
+
+div.blog-featured h2 a:link, 
+div.blog-featured h2 a:visited, 
+div.blog h2 a:link, 
+div.blog h2 a:visited, 
+div.item-page h2 a:link, 
+div.item-page h2 a:visited,
+ul#archive-items li.row0 h2 a:link,
+ul#archive-items li.row0 h2 a:visited {
+	color: #677A38;
+	text-decoration: none;
+}
+
+p.readmore a:link, 
+p.readmore a:visited {
+	background: url(../images/green/readmore_rtl.png) no-repeat left center;
+}

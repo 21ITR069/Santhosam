@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+ <extension type="package" version="2.5" method="upgrade">
+ <name>Kaiser</name>
+ <packagename>kaiser</packagename>
+ <creationDate>February 2014</creationDate>
+ <author>Markus Bopp - Crosstec GmbH &amp; Co. KG</author>
+ <copyright>Copyright © 2013 Markus Bopp - Crosstec GmbH &amp; Co. KG</copyright>
+ <version>2.0</version>
+ <url>http://crosstec.de/</url>
+ <packager>Crosstec GmbH &amp; Co. KG</packager>
+ <scriptfile>script.php</scriptfile>
+ <description>Package to install the template, slider and Gantry.</description>
+ <files folder="packages">
+    <file type="plugin" id="rokextender" group="system">rokextender.zip</file>
+    <file type="module" id="mod_roknavmenu" client="site">mod_roknavmenu.zip</file>
+    <file type="template" id="tpl_kaiser" client="site">tpl_kaiser.zip</file>
+ </files>
+ </extension>

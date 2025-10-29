@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE install PUBLIC "-//Joomla! 1.6//DTD template 1.0//EN" "http://www.joomla.org/xml/dtd/1.6/template-install.dtd">
+<extension version="1.7" type="template" client="site">
+	<name>dj-promedical</name>
+	<creationDate>16/11/2011</creationDate>
+	<author>joomla-monster.com</author>
+	<authorEmail>info@joomla-monster.com</authorEmail>
+	<authorUrl>joomla-monster.com</authorUrl>
+	<copyright>Copyright (C) 2005 - 2011 Open Source Matters, Inc. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<version>1.01</version>
+	<description><![CDATA[
+	<head>
+		<style>
+			body {
+				font-family:Arial, Helvetica, sans-serif;
+				font-size:11px;
+			}
+			a:link,
+			a:visited {
+				color:#4991c1;
+				font-weight:bold;
+			}
+			a:hover {
+				text-decoration:underline;
+			}
+			h2 {
+				color:#fa9539;
+				text-transform:uppercase;
+				font-size:16px;
+				padding:0;
+				margin:2px 0;
+			}
+			p {
+				padding:0;
+				margin:4px 0;
+			}
+			#left-logo {
+			float:left;
+			width: 320px;
+			height:100px;
+			display:block;
+			padding-top:50px;
+			}
+			#right-text {
+				float:left;
+				width:400px;
+			}
+			
+			#info {
+				border:1px solid #efefef;
+				padding:10px;
+				background:#ffffff;
+			}
+			#info p {
+				font-size:10px;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="left-logo">
+			<a target="_blank" href="http://www.joomla-monster.com"><img src="http://joomla-monster.com/images/jm-logo.png" /></a>
+		</div>		
+		<div id="right-text">
+			<h2>Template dj-promedical</h2>
+			
+				<p><b>Templates for Joomla! CMS</b></p>
+			<div id="info">
+				<p><b>Template Version:</b> 1.01</p>
+			</div>
+<p>
+Custom Joomla services: <a target="_blank" href="http://www.design-joomla.eu">http://www.design-joomla.eu</a><br /><br />
+</p>
+		
+		</div>
+		</body>
+	]]></description>
+	<files>
+		<folder>css</folder>
+		<folder>html</folder>
+		<folder>images</folder>
+		<folder>lib</folder>
+		<folder>language</folder>
+		<filename>index.html</filename>
+		<filename>index.php</filename>
+		<filename>templateDetails.xml</filename>
+		<filename>template_preview.png</filename>
+		<filename>template_thumbnail.png</filename>
+		<filename>favicon.ico</filename>
+		<filename>component.php</filename>
+	</files>
+	<positions>
+		<position>top</position>
+		<position>dj-menu-top</position>
+		<position>header-mod</position>
+		<position>header</position>
+		<position>position-7</position>
+		<position>breadcrumbsload</position>
+		<position>catalog</position>
+		<position>content-bottom</position>
+		<position>rightload</position>
+		<position>bottom1</position>
+		<position>bottom2</position>
+		<position>menu-bottom</position>
+		<position>copyrights</position>		
+	</positions>	
+	<!-- 	For core templates, we also install/uninstall the language files in the core language folders.
+	-->
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.tpl_dj-promedical.ini</language>
+		<language tag="en-GB">en-GB/en-GB.tpl_dj-promedical.sys.ini</language>
+	</languages>
+	
+	<config>
+		<fields name="params">
+			<fieldset name="advanced">
+				<field name="logo" type="media"
+					hide_default="1"
+					label="TPL_DJ-PROMEDICAL_FIELD_LOGO_LABEL" description="TPL_DJ-PROMEDICAL_FIELD_LOGO_DESC" />
+				<field name="sitetitle"  type="text" default=""
+					label="TPL_DJ-PROMEDICAL_FIELD_SITETITLE_LABEL"
+					description="TPL_DJ-PROMEDICAL_FIELD_SITETITLE_DESC"
+					filter="string" />
+				<field name="sitedescription"  type="text" default=""
+					label="TPL_DJ-PROMEDICAL_FIELD_DESCRIPTION_LABEL"
+					description="TPL_DJ-PROMEDICAL_FIELD_DESCRIPTION_DESC"
+					filter="string" />
+				<field name="fontswitcher" type="list" default="1" label="TPL_DJ-PROMEDICAL_FIELD_FONTSWITCHER_LABEL" description="TPL_DJ-PROMEDICAL_FIELD_FONTSWITCHER_DESC">
+		            <option value="1">TPL_DJ-PROMEDICAL_OPTION_ENABLED</option>
+		            <option value="0">TPL_DJ-PROMEDICAL_OPTION_DISABLED</option>
+				</field>
+				<field name="fontsize" type="list" default="12" label="TPL_DJ-PROMEDICAL_FIELD_FONTSIZE_LABEL" description="TPL_DJ-PROMEDICAL_FIELD_FONTSIZE_DESC">
+		            <option value="11">11px</option>
+		            <option value="12">12px</option>
+		            <option value="14">14px</option>
+		    	</field>
+				<field name="stylearea" type="list" default="1" label="TPL_DJ-PROMEDICAL_FIELD_STYLEAREA_LABEL" description="TPL_DJ-PROMEDICAL_FIELD_STYLEAREA_DESC">
+				    <option value="1">TPL_DJ-PROMEDICAL_OPTION_ENABLED</option>
+				    <option value="0">TPL_DJ-PROMEDICAL_OPTION_DISABLED</option>
+			    </field>   
+			    <field name="template_color" type="list" default="1" label="TPL_DJ-PROMEDICAL_FIELD_TEMPLATECOLOR_LABEL" description="TPL_DJ-PROMEDICAL_FIELD_TEMPLATECOLOR_DESC">
+		            <option value="1">TPL_DJ-PROMEDICAL_OPTION_BLUE</option>
+		            <option value="2">TPL_DJ-PROMEDICAL_OPTION_GREEN</option>
+		            <option value="3">TPL_DJ-PROMEDICAL_OPTION_PURPLE</option>
+			    </field>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

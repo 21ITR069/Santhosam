@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE install PUBLIC "-//Joomla! 1.6//DTD template 1.0//EN" "http://www.joomla.org/xml/dtd/1.6/template-install.dtd">
+<extension version="2.5" type="template" client="site">
+	<name>jm-cafeteria</name>
+	<creationDate>17/04/2012</creationDate>
+	<author>joomla-monster.com</author>
+	<authorEmail>joomla-monster@design-joomla.eu</authorEmail>
+	<authorUrl>joomla-monster.com</authorUrl>
+	<copyright>Copyright (C) 2005 - 2011 Open Source Matters, Inc. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<version>1.01</version>
+	<description><![CDATA[
+	<head>
+		<style>
+			body {
+				font-family:Arial, Helvetica, sans-serif;
+				font-size:11px;
+			}
+			a:link,
+			a:visited {
+				color:#4991c1;
+				font-weight:bold;
+			}
+			a:hover {
+				text-decoration:underline;
+			}
+			h2 {
+				color:#fa9539;
+				text-transform:uppercase;
+				font-size:16px;
+				padding:0;
+				margin:2px 0;
+			}
+			p {
+				padding:0;
+				margin:4px 0;
+			}
+			#left-logo {
+				float:left;
+				width: 320px;
+				height:100px;
+				display:block;
+				padding-top:50px;
+			}
+			#right-text {
+				float:left;
+				width:400px;
+			}
+			#info {
+				border:1px solid #efefef;
+				padding:10px;
+				background:#ffffff;
+				margin: 0 0 10px 0;
+			}
+			#info p {
+				font-size:12px;
+				margin: 0;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="left-logo">
+			<a target="_blank" href="http://www.joomla-monster.com"><img src="http://joomla-monster.com/images/jm-logo.png" /></a>
+		</div>		
+		<div id="right-text">
+			<h2>Template jm-cafeteria</h2>
+			<p><b>Templates for Joomla! CMS</b></p>
+			<div id="info">
+				<p><b>Template Version:</b> 1.01</p>
+			</div>
+			<p style="font-size: 11px;">
+			Our site: <a target="_blank" href="http://www.joomla-monster.com">www.joomla-monster.com</a><br />
+			DJ-Extensions: <a target="_blank" href="http://www.dj-extensions.com">www.dj-extensions.com</a><br />
+			Custom Joomla services: <a target="_blank" href="http://www.design-joomla.eu">www.design-joomla.eu</a><br />
+			</p>
+		</div>
+	</body>
+	]]></description>
+	<files>
+		<filename>component.php</filename>
+		<filename>favicon.ico</filename>
+		<filename>index.php</filename>
+		<filename>template_preview.png</filename>
+		<filename>template_thumbnail.png</filename>
+		<folder>css</folder>
+		<folder>html</folder>
+		<folder>images</folder>
+		<folder>lib</folder>
+		<folder>language</folder>
+	</files>
+	<positions>
+		<position>bottom</position>
+		<position>breadcrumbsload</position>
+		<position>content-top</position>
+		<position>content-bot1</position>
+		<position>content-bot2</position>
+		<position>copyrights</position>
+		<position>dj-menu-top</position>
+		<position>header</position>
+		<position>middle</position>
+		<position>position-0</position>
+		<position>position-7</position>
+		<position>rightload</position>
+		<position>slogan</position>
+	</positions>
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.tpl_jm-cafeteria.ini</language>
+		<language tag="en-GB">en-GB/en-GB.tpl_jm-cafeteria.sys.ini</language>
+	</languages>
+	<config>
+		<fields name="params">
+			<fieldset name="advanced">
+				<field name="logo" type="media" hide_default="1" label="TPL_JM-CAFETERIA_FIELD_LOGO_LABEL" description="TPL_JM-CAFETERIA_FIELD_LOGO_DESC" />
+				<field name="sitetitle"  type="text" default="" label="TPL_JM-CAFETERIA_FIELD_SITETITLE_LABEL" description="TPL_JM-CAFETERIA_FIELD_SITETITLE_DESC" filter="string" />
+				<field name="sitedescription"  type="text" default="" label="TPL_JM-CAFETERIA_FIELD_DESCRIPTION_LABEL" description="TPL_JM-CAFETERIA_FIELD_DESCRIPTION_DESC" filter="string" />
+				<field name="fontname" type="list" default="Droid Serif, serif" label="TPL_JM-CAFETERIA_FIELD_FONTNAME_LABEL" description="TPL_JM-CAFETERIA_FIELD_FONTNAME_DESC">
+					<option value="Droid Serif, serif">TPL_JM-CAFETERIA_OPTION_DROID</option>
+					<option value="Arial, Helvetica, sans-serif">TPL_JM-CAFETERIA_OPTION_ARIAL</option>
+					<option value="Georgia, Times New Roman, Times, serif">TPL_JM-CAFETERIA_OPTION_GEORGIA</option>
+					<option value="Tahoma, Geneva, sans-serif">TPL_JM-CAFETERIA_OPTION_TAHOMA</option>
+				</field>
+				<field name="fontname_module" type="list" default="Lobster, cursive" label="TPL_JM-CAFETERIA_FIELD_FONTNAMEHEADINGS_LABEL" description="TPL_JM-CAFETERIA_FIELD_FONTNAMEHEADINGS_DESC">
+					<option value="Lobster, cursive">TPL_JM-CAFETERIA_OPTION_LOBSTER</option>
+					<option value="Arial, Helvetica, sans-serif">TPL_JM-CAFETERIA_OPTION_ARIAL</option>
+					<option value="Georgia, Times New Roman, Times, serif">TPL_JM-CAFETERIA_OPTION_GEORGIA</option>
+					<option value="Tahoma, Geneva, sans-serif">TPL_JM-CAFETERIA_OPTION_TAHOMA</option>
+				</field>
+				<field name="fontswitcher" type="list" default="1" label="TPL_JM-CAFETERIA_FIELD_FONTSWITCHER_LABEL" description="TPL_JM-CAFETERIA_FIELD_FONTSWITCHER_DESC">
+		            <option value="1">TPL_JM-CAFETERIA_OPTION_ENABLED</option>
+		            <option value="0">TPL_JM-CAFETERIA_OPTION_DISABLED</option>
+				</field>
+				<field name="fontsize" type="list" default="14" label="TPL_JM-CAFETERIA_FIELD_FONTSIZE_LABEL" description="TPL_JM-CAFETERIA_FIELD_FONTSIZE_DESC">
+		            <option value="12">12px</option>
+		            <option value="14">14px</option>
+		            <option value="16">16px</option>
+		    	</field>
+				<field name="stylearea" type="list" default="1" label="TPL_JM-CAFETERIA_FIELD_STYLEAREA_LABEL" description="TPL_JM-CAFETERIA_FIELD_STYLEAREA_DESC">
+				    <option value="1">TPL_JM-CAFETERIA_OPTION_ENABLED</option>
+				    <option value="0">TPL_JM-CAFETERIA_OPTION_DISABLED</option>
+			    </field>
+			    <field name="template_color" type="list" default="1" label="TPL_JM-CAFETERIA_FIELD_TEMPLATECOLOR_LABEL" description="TPL_JM-CAFETERIA_FIELD_TEMPLATECOLOR_DESC">
+		            <option value="1">TPL_JM-CAFETERIA_OPTION_RED</option>
+		            <option value="2">TPL_JM-CAFETERIA_OPTION_GREEN</option>
+		            <option value="3">TPL_JM-CAFETERIA_OPTION_VIOLET</option>
+			    </field>
+				<field name="schemeoption" type="list" default="left-content-right" label="TPL_JM-CAFETERIA_FIELD_SCHEMEOPTION_LABEL" description="TPL_JM-CAFETERIA_FIELD_SCHEMEOPTION_DESC">
+		            <option value="left-content-right">TPL_JM-CAFETERIA_OPTION_1</option>
+		            <option value="left-right-content">TPL_JM-CAFETERIA_OPTION_2</option>
+		            <option value="content-left-right">TPL_JM-CAFETERIA_OPTION_3</option>
+		        </field>
+			    <field name="top_page_height"  type="text" default="180px" label="TPL_JM-CAFETERIA_FIELD_TOP_PAGE_HEIGHT_LABEL" description="TPL_JM-CAFETERIA_FIELD_TOP_PAGE_HEIGHT_DESC" filter="string" />
+				<field name="content_width" type="text" default="460px" label="TPL_JM-CAFETERIA_FIELD_PAGEWIDTH_LABEL" description="TPL_JM-CAFETERIA_FIELD_PAGEWIDTH_DESC" />
+    			<field name="left_width" type="text" default="230px" label="TPL_JM-CAFETERIA_FIELD_LEFTWIDTH_LABEL" description="TPL_JM-CAFETERIA_FIELD_LEFTWIDTH_DESC" />
+				<field name="right_width" type="text" default="230px" label="TPL_JM-CAFETERIA_FIELD_RIGHTWIDTH_LABEL" description="TPL_JM-CAFETERIA_FIELD_RIGHTWIDTH_DESC" />
+			</fieldset>
+		</fields>
+	</config>
+</extension>

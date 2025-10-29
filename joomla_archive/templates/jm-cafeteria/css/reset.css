@@ -1,0 +1,88 @@
+/*--------------------------------------------------------------
+# Copyright (C) joomla-monster.com
+# License: http://www.joomla-monster.com/license.html Joomla-Monster Proprietary Use License
+# Website: http://www.joomla-monster.com
+# Support: info@joomla-monster.com
+---------------------------------------------------------------*/
+
+/*********************** RESET GLOBAL STYLES ***********************/
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0 0 5px 0;
+	font-weight: normal;
+	line-height: 1.2em;
+}
+
+h1 {
+    font-size: 2.3em;
+}
+
+h2 {
+    font-size: 2.1em;
+}
+
+h3 {
+    font-size: 1.9em;
+}
+
+h4 {
+    font-size: 1.7em;
+}
+
+h5 {
+    font-size: 1.5em;
+}
+
+h6 {
+    font-size: 1.3em;
+}
+
+fieldset {
+    margin: 0;
+    padding: 0 0 20px;
+    border: 0;
+}
+
+fieldset legend {
+	font-weight: bold;
+	border-bottom: 1px solid #eee;
+	padding: 0 0 10px;
+	margin: 0 0 20px;
+	display: block;
+	width: 100%;
+}
+
+p {
+    margin: 5px 0;
+    padding: 0;
+}
+
+ul {
+    margin: 5px 0;
+    padding: 0;
+    list-style: none;
+}
+
+ul li {
+	margin: 0 0 0 3px;
+	padding: 0 0 0 20px;
+	background-repeat: no-repeat;
+	background-position: left 7px;
+	background-image: url(../images/li.png);	
+}
+
+ul li ul li {
+	padding: 0 0 0 15px;
+}
+
+a:link, a:visited {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a img {
+    border: none;
+}

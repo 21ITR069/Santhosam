@@ -1,0 +1,119 @@
+@import url(http://fonts.googleapis.com/css?family=Open+Sans);
+
+
+
+/* STRUCTURE */
+
+#cpagewrap {
+	padding: 5px;
+	width: 960px;
+	margin: 20px auto;
+}
+header {
+	height: 80px;
+	padding: 0 15px;
+}
+#ccontent {
+	width: 290px;
+	float: left;
+	padding: 5px 15px;
+}
+
+#cmiddle {
+	width: 294px; /* Account for margins + border values */
+	float: left;
+	padding: 5px 15px;
+	margin: 0px 5px 5px 5px;
+}
+
+#csidebar {
+	width: 270px;
+	padding: 5px 15px;
+	float: left;
+}
+footer {
+	clear: both;
+	padding: 0 15px;
+}
+
+/************************************************************************************
+MEDIA QUERIES
+*************************************************************************************/
+/* for 980px or less */
+@media screen and (max-width: 980px) {
+	
+	#cpagewrap {
+		width: 94%;
+	}
+	#ccontent {
+		width: 41%;
+		padding: 1% 4%;
+	}
+	#cmiddle {
+		width: 41%;
+		padding: 1% 4%;
+		margin: 0px 0px 5px 5px;
+		float: right;
+	}
+	
+	#csidebar {
+		clear: both;
+		padding: 1% 4%;
+		width: auto;
+		float: none;
+	}
+
+	header, footer {
+		padding: 1% 4%;
+	}
+}
+
+/* for 700px or less */
+@media screen and (max-width: 600px) {
+
+	#ccontent {
+		width: auto;
+		float: none;
+	}
+	
+	#cmiddle {
+		width: auto;
+		float: none;
+		margin-left: 0px;
+	}
+	
+	#csidebar {
+		width: auto;
+		float: none;
+	}
+
+}
+
+/* for 480px or less */
+@media screen and (max-width: 480px) {
+
+	header {
+		height: auto;
+	}
+	h1 {
+		font-size: 2em;
+	}
+}
+
+
+#ccontent {
+	background: #f8f8f8;
+}
+#cmiddle {
+	background: #f2f2f2;
+}
+#csidebar {
+	background: #dddddd;
+}
+header, #ccontent, #cmiddle, #csidebar {
+	margin-bottom: 5px;
+}
+
+#cpagewrap, header, #ccontent, #cmiddle, #csidebar, footer {
+	border: none 1px #ccc;
+}

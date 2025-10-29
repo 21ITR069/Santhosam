@@ -1,0 +1,99 @@
+/*--------------------------------------------------------------
+# Copyright (C) joomla-monster.com
+# License: http://www.joomla-monster.com/license.html Joomla-Monster Proprietary Use License
+# Website: http://www.joomla-monster.com
+# Support: info@joomla-monster.com
+---------------------------------------------------------------*/
+
+/*********************** IE7 RTL ONLY ************************/
+
+.dj-main {
+	direction: ltr;
+	text-align: right;
+	float: left;
+}
+
+.dj-main li.dj-up {
+	float: right;
+}
+
+.dj-main li a.dj-up_a {
+	float: none;
+    float: left;
+}
+
+.dj-main li a.dj-up_a span {
+	float: none;
+    float: left;
+}
+
+.dj-main li:hover ul.dj-submenu,
+.dj-main li.hover ul.dj-submenu {
+	left: auto;
+	right: 0;
+}
+
+.dj-main li:hover ul.dj-submenu li,
+.dj-main li.hover ul.dj-submenu li {
+	float: right;
+}
+
+.dj-main li:hover ul,
+.dj-main li:hover li:hover ul,
+.dj-main li:hover li:hover li:hover ul,
+.dj-main li:hover li:hover li:hover li:hover ul,
+.dj-main li:hover li:hover li:hover li:hover li:hover ul,
+.dj-main li.hover ul,
+.dj-main li.hover li.hover ul,
+.dj-main li.hover li.hover li.hover ul,
+.dj-main li.hover li.hover li.hover li.hover ul,
+.dj-main li.hover li.hover li.hover li.hover li.hover ul {
+	left: auto;
+	right: 225px;
+}
+
+.dj-main ul, 
+.dj-main li:hover ul ul,
+.dj-main li:hover li:hover ul ul,
+.dj-main li:hover li:hover li:hover ul ul,
+.dj-main li:hover li:hover li:hover li:hover ul ul,
+.dj-main ul, 
+.dj-main li.hover ul ul,
+.dj-main li.hover li.hover ul ul,
+.dj-main li.hover li.hover li.hover ul ul,
+.dj-main li.hover li.hover li.hover li.hover ul ul {
+	left: 0;
+	right: auto;
+}
+
+ /********** template **********/
+
+div.pagination li {
+	zoom: 1;
+}
+
+ /********** djcatalog2 **********/
+
+#djcatalog {
+	zoom: 1;
+}
+
+.djf_mod .djf_left,
+.djf_mod .djf_gal .djc_col {
+    float: none;
+}
+
+
+ /********** dj-imageslider **********/
+
+.djslider span.load-button {
+	float: none;
+	display: inline-block;
+}
+
+/* fix position of djimageslider */
+.djslider-loader {
+    zoom: 1;
+}
+
+

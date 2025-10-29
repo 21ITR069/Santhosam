@@ -1,0 +1,67 @@
+/*--------------------------------------------------------------
+# Copyright (C) joomla-monster.com
+# License: http://www.joomla-monster.com/license.html Joomla-Monster Proprietary Use License
+# Website: http://www.joomla-monster.com
+# Support: info@joomla-monster.com
+---------------------------------------------------------------*/
+
+/*********************** IE7 ************************/
+
+.dj-main li.dj-up {
+    display: inline;
+}
+
+.dj-main li a.dj-up_a {
+	display: inline;
+	margin: 0 3px 0 0;
+}
+
+.dj-main li.hover li.hover ul, 
+.dj-main li.hover li.hover li.hover ul, 
+.dj-main li.hover li.hover li.hover li.hover ul, 
+.dj-main li.hover li.hover li.hover li.hover li.hover ul {
+	top: -22px;
+}
+
+ /********** modules **********/
+
+#jm-main {
+	display: inline-block;
+}
+
+#jm-main {
+	clear: left;
+	clear: right;
+}
+
+.jm-module{
+	zoom: 1;
+	position: static;
+}
+
+.jm-module.arrow-left {
+    position: relative;
+}
+
+
+.jm-header-separator {
+	height: 1px;
+	display: inline-block;
+	width: 100%;
+}
+
+/********** djcatalog **********/
+
+#djcatalog .djc_filters .djc_filters_in,
+#djcatalog .djc_order .djc_order_in {
+	zoom: 1;
+}
+
+#djcatalog .djc_tabs .nav-tabs > li {
+    display: inline;
+}
+
+#djcatalog.djc_item button#djc_contact_form_button {
+    line-height: 20px;
+    padding: 0;
+}

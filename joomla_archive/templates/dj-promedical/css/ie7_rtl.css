@@ -1,0 +1,119 @@
+/*--------------------------------------------------------------
+ # Copyright (C) joomla-monster.com
+ # License: http://www.joomla-monster.com/license.html Joomla-Monster Proprietary Use License
+ # Website: http://www.joomla-monster.com
+ # Support: info@joomla-monster.com
+ ---------------------------------------------------------------*/
+
+#jm-bottom-menu .jm-moduletable .jm-mod-content {
+	float: none;
+}
+
+#jm-bottom-menu ul li a {
+	display: inline-block;
+}
+
+/*** dj-menu with mootools ***/
+.dj-main {
+    direction: ltr;
+    text-align: left;
+    zoom: 1;
+    float: left;
+}
+
+.dj-main img {
+    float: right;
+}
+
+.dj-main li.dj-up {
+    float: right;
+}
+
+.dj-main li a.dj-up_a {
+    float: none;
+    float: left;
+}
+
+.dj-main li a.dj-up_a span {
+    direction: rtl;
+    cursor: pointer;
+    float: none;
+    float: left;
+}
+
+.dj-main li a.dj-up_a span img {
+    float: none;
+}
+
+.dj-main li a.dj-up_a span.dj-drop {
+    float: none;
+    float: left;
+}
+
+.dj-main li.hover ul.dj-submenu {
+    left: auto;
+    right: 0;
+}
+
+.dj-main li.hover ul.dj-submenu li {
+    height: auto;
+}
+
+.dj-main li.hover ul.dj-submenu li a {
+    overflow: hidden;
+}
+
+.dj-main li.hover li.hover ul, .dj-main li.hover li.hover li.hover ul, .dj-main li.hover li.hover li.hover li.hover ul, .dj-main li.hover li.hover li.hover li.hover li.hover ul {
+    left: auto;
+    right: 226px;
+}
+
+.dj-main ul, .dj-main li.hover ul ul, .dj-main li.hover li.hover ul ul, .dj-main li.hover li.hover li.hover ul ul, .dj-main li.hover li.hover li.hover li.hover ul ul {
+    left: 0;
+    right: auto;
+}
+
+/*** dj-menu without mootools ***/
+.dj-main li:hover ul.dj-submenu {
+    left: auto;
+    right: 0;
+}
+
+.dj-main li:hover ul.dj-submenu li {
+    height: auto;
+}
+
+.dj-main li:hover ul.dj-submenu li a {
+    overflow: hidden;
+}
+
+.dj-main li:hover li:hover ul, .dj-main li:hover li:hover li:hover ul, .dj-main li:hover li:hover li:hover li:hover ul, .dj-main li:hover li:hover li:hover li:hover li:hover ul {
+    left: auto;
+    right: 226px;
+}
+
+.dj-main ul, .dj-main li:hover ul ul, .dj-main li:hover li:hover ul ul, .dj-main li:hover li:hover li:hover ul ul, .dj-main li:hover li:hover li:hover li:hover ul ul {
+    left: 0;
+    right: auto;
+}
+
+/*** editor ***/
+
+a.readon:link, a.readon:visited {
+	zoom: 1;
+}
+
+/*** djcatalog ***/
+
+#djcatalog {
+	zoom: 1;
+}
+
+.djf_mod .djf_gal .djc_col {
+    float: left;
+}
+
+/* fix position of djimageslider */
+.djslider-loader {
+    zoom: 1;
+}

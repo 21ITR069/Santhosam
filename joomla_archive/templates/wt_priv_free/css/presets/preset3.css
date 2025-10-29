@@ -1,0 +1,113 @@
+a {
+  color: #84c69b;
+}
+a:hover {
+  color: #61b67f;
+}
+.sp-megamenu-parent >li.active>a,
+.sp-megamenu-parent >li:hover>a {
+  color: #fff;
+}
+.sp-megamenu-parent .sp-dropdown li.sp-menu-item >a:hover {
+  background: #84c69b;
+}
+.sp-megamenu-parent .sp-dropdown li.sp-menu-item.active>a {
+  color: #84c69b;
+}
+#offcanvas-toggler >i {
+  color: #999;
+}
+#offcanvas-toggler >i:hover {
+  color: #84c69b;
+}
+.btn-primary,
+.sppb-btn-primary {
+  border-color: #6fbc8a;
+  background-color: #84c69b;
+}
+.btn-primary:hover,
+.sppb-btn-primary:hover {
+  border-color: #50ad71;
+  background-color: #61b67f;
+}
+ul.social-icons >li a:hover {
+  color: #84c69b;
+}
+.sp-page-title {
+  background: #84c69b;
+}
+.layout-boxed .body-innerwrapper {
+  background: #ffffff;
+}
+.sp-module ul >li >a {
+  color: #000000;
+}
+.sp-module ul >li >a:hover {
+  color: #84c69b;
+}
+.sp-module .latestnews >div >a {
+  color: #000000;
+}
+.sp-module .latestnews >div >a:hover {
+  color: #84c69b;
+}
+.sp-module .tagscloud .tag-name:hover {
+  background: #84c69b;
+}
+.sp-simpleportfolio .sp-simpleportfolio-filter > ul > li.active > a,
+.sp-simpleportfolio .sp-simpleportfolio-filter > ul > li > a:hover {
+  background: #84c69b;
+  color: #fff;
+}
+.search .btn-toolbar button {
+  background: #84c69b;
+}
+.post-format {
+  background: #84c69b;
+}
+.voting-symbol span.star.active:before {
+  color: #84c69b;
+}
+.sp-rating span.star:hover:before,
+.sp-rating span.star:hover ~ span.star:before {
+  color: #61b67f;
+}
+.entry-link,
+.entry-quote {
+  background: #84c69b;
+}
+blockquote {
+  border-color: #84c69b;
+}
+.carousel-left:hover,
+.carousel-right:hover {
+  background: #84c69b;
+}
+#sp-footer {
+  background: #84c69b;
+}
+.sp-comingsoon body {
+  background-color: #84c69b;
+}
+.pagination>li>a,
+.pagination>li>span {
+  color: #000000;
+}
+.pagination>li>a:hover,
+.pagination>li>a:focus,
+.pagination>li>span:hover,
+.pagination>li>span:focus {
+  color: #000000;
+}
+.pagination>.active>a,
+.pagination>.active>span {
+  border-color: #84c69b;
+  background-color: #84c69b;
+}
+.pagination>.active>a:hover,
+.pagination>.active>a:focus,
+.pagination>.active>span:hover,
+.pagination>.active>span:focus {
+  border-color: #84c69b;
+  background-color: #84c69b;
+}

@@ -1,0 +1,595 @@
+/**************************************************************************************/
+/*
+/*		Designed by 'AS Designing'
+/*		Web: http://www.asdesigning.com
+/*		Web: http://www.astemplates.com
+/*		License: GNU/GPL
+/*
+/**************************************************************************************/
+
+/**************************************************************************************/
+/*   Columns Left & Right
+/**************************************************************************************/
+/**************************************************************************************/
+
+#colleft
+{
+	float: left;
+}
+
+#colright
+{
+	float: right;
+}
+
+#colleft h1, 
+#colleft h2, 
+#colleft h3
+{
+    margin: 0px 0px 15px 0px;
+	padding: 10px 20px 10px 25px;
+}
+
+#colleft h4,
+#colright h4
+{
+	padding: 0px 0px 0px 0px;
+	font-size: 13px;
+}
+
+#colleft h4.alignright,
+#colright h4.alignright
+{
+	text-align: right;
+}
+
+#colleft p,
+#colright p
+{
+    padding: 25px 0px 10px 0px;
+	overflow: hidden;  
+}
+
+#colleft ul,
+#colright ul 
+{
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+#colleft ul li,
+#colright ul li  
+{
+	line-height: 30px;
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 10px;
+	list-style: disc inside none;
+	background-position: left top;		
+	background-repeat: repeat-x;
+}
+
+#colleft ul li li,
+#colright ul li li 
+{
+	padding: 0x 0px 0px 25px;
+}
+
+#colleft ul li:hover,
+#colright ul li:hover
+{
+	background-position: left top;		
+	background-repeat: repeat-x;
+}
+
+#colleft .row4 ul li,
+#colleft .row5 ul li
+{
+}
+
+#colright .row4 ul li,  
+#colright .row5 ul li  
+{
+}
+	
+#colleft ul li a,
+#colright ul li a  
+{
+    margin: 0px;
+	padding: 0px;
+}
+
+#colleft ul li a:hover,
+#colleft ul li.active a  
+{
+
+}
+
+#colright ul li a:hover,
+#colright ul li.active a  
+{
+}
+
+#colleft ul ul,
+#colright ul ul
+{
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+#colleft ul li.active ul li a,
+#colright ul li.active ul li a,
+#colleft ul ul li a,
+#colright ul ul li a
+{ 
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+#colleft ul li.active ul li a:hover,
+#colleft ul ul li a:hover  
+{
+    margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+
+}
+
+#colright ul li.active ul li a:hover,
+#colright ul ul li a:hover  
+{
+}
+
+#colleft ul ul ul li a,
+#colleft ul ul ul li a:hover
+{
+}
+
+#colleft ul ul ul li a:hover
+{
+}
+
+#colright ul ul ul li a
+{
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 45px;
+}
+
+#colright ul ul ul li a:hover
+{
+    margin: 0px 0px 0px -10px;
+    padding: 0px 0px 0px 55px;
+}
+
+#colleft a,
+#colright a
+{
+	outline-style: none;	
+}
+
+#colleft a:hover,
+#colright a:hover
+{
+}
+
+/**************************************************************************************/
+
+#colleft input,
+#colright input
+{
+}
+
+#colleft .row4 input,
+#colright .row4 input,
+#colleft .row5 input,
+#colright .row5 input
+{
+	width: 164px;
+	border: 1px solid #C0C0C0;
+}
+
+/**************************************************************************************/
+
+
+#colleft .control-group .controls,
+#colleft .control-group .control-label
+{
+	width: auto;
+	clear: both;
+	padding: 0px;
+}
+
+#colleft input.button,
+#colleft button.btn,
+#colright input.button,
+#colright button.btn
+{
+	width: 110px;
+	margin: 20px 0px 25px 0px;
+	clear: both;
+}
+
+#colleft input[type="checkbox"],
+#colleft input[type="radio"]
+{
+	float: left;
+	width: 15px;
+	height: 15px;
+	margin: 0px 5px 0px 0px;	
+	border: none;
+	background-color: transparent;
+	clear: none;
+}
+
+#colleft img
+{
+	float: left;
+	margin: 0px 18px 16px 0px;
+	padding: 0px 0px 0px 0px;
+}
+
+#colright img
+{
+	float: right;
+	margin: 0px 0px 16px 18px;
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
+
+#colleft img.left,
+#colright img.left
+{
+	float: left;
+	margin: 0px 15px 15px 0px;
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
+
+#colleft img.right,
+#colright img.right
+{
+	float: right;
+	margin: 0px 0px 15px 15px;
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
+
+#colleft .post img,
+#colright .post img
+{
+	float: left;
+	margin: 4px 15px 10px 0px;
+	padding: 0px;
+	border: none;
+}
+
+#colleft .post p,
+#colright .post p
+{
+	clear: both;
+}
+
+#colleft .testimonials,
+#colright .testimonials
+{
+	font-style: italic; 
+}
+
+#colleft .sign,
+#colright .sign
+{
+	font-size: 11px;
+	text-align: right;
+	font-style: normal;
+	margin: 8px 0px 0px 0px;	
+}
+
+#colleft .testimonials img,
+#colright .testimonials img
+{
+	float: left;
+	padding: 0px;
+	margin: 0px 17px 6px 0px;	
+	border: none;
+	background-color: transparent;	
+}
+
+#colleft .item-separator,
+#colright .item-separator
+{
+	height: 34px;	
+}
+
+#colleft #searchbox,
+#colright #searchbox
+{
+}
+
+#colleft #searchbox input,
+#colright #searchbox input
+{
+	width: 200px;
+	padding: 4px 0px 4px 30px;
+}
+
+#colleft .post,
+#colright .post
+{
+    padding: 0px 0px 25px 0px;
+	overflow: hidden; 
+}
+
+#colleft .posttitle,
+#colright .posttitle
+{
+	height: 18px;
+	float: left;
+    margin: 0px 0px 20px 0px;
+	padding: 3px 30px 0px 30px;
+	text-align: center;
+	font-size: 12px;
+}
+
+#colleft .more,
+#colright .more
+{
+	height: 15px;
+	float: right;
+}
+
+#colleft .news,
+#colright .news
+{
+	padding: 0px 0px 20px 0px;
+	margin: 0px 0px 22px 0px;
+	overflow: hidden;
+}
+
+#colleft .tips,
+#colright .tips,
+#colleft .why,
+#colright .why
+{
+	padding: 5px 0px 6px 0px;
+	margin: 0px 0px 0px 0px;
+}
+
+#colleft .tip_last,
+#colright .tip_last,
+#colleft .why_last,
+#colright .why_last
+{
+	padding: 5px 0px 0px 0px;
+	margin: 0px 0px 1px 0px;
+}
+
+#colleft .news h4,
+#colright .news h4
+{
+	padding: 0px 0px 10px 64px;
+	text-shadow: none;
+}
+
+#colright .news h4
+{
+	padding: 0px 0px 10px 0px;
+}
+
+/**************************************************************************************/
+
+#colleft .moduletable,
+#colleft .moduletable_text, 
+#colleft .moduletable_menu,
+#colleft .contentpaneopen
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
+
+#colleft .moduletable #login-form ul,
+#colright .moduletable #login-form ul,
+{
+	margin: 0px 0px 0px 10px;
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
+
+
+#colleft #whosonline .moduletable p,
+#colleft .moduletable .custom p,
+#colleft .moduletable_menu .menu
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
+
+#colleft .moduletable #login-form,
+#colright .moduletable #login-form
+{
+	padding: 0px 0px 0px 0px;
+}
+
+#colleft .moduletable_menu ul.menu,
+#colleft .moduletable ul.menu
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
+
+#colright .moduletable_menu ul.menu,
+#colright .moduletable ul.menu
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;	
+}
+
+/**************************************************************************************/
+
+#colleft ul.whosonline,
+#colright ul.whosonline
+{
+	margin: 20px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+}
+
+#colleft ul.whosonline li,
+#colright ul.whosonline li
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+	list-style: none;
+	background-image: none;
+}
+
+#colleft .inputbox,
+#colright .inputbox
+{
+	font-size: 11px;
+}
+
+#colleft .banneritem_text,
+#colright .banneritem_text
+{
+    margin: 0px 0px 10px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+#colleft .custom,
+#colright .custom
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+}
+
+#colleft #form-login-username
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;	
+}
+
+#colright #form-login-username
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;	
+}
+
+#colleft #form-login-password
+{
+	margin: 0px 0px 0px 0px;
+	padding: 10px 0px 0px 0px;
+}
+
+#colright #form-login-password
+{
+	margin: 0px 0px 0px 0px;
+	padding: 10px 0px 0px 0px;
+}
+
+#colleft #form-login-remember
+#colright #form-login-remember
+{
+	float: left;
+    margin: 0px 0px 5px 0px;
+	padding: 20px 0px 0px 0px;	
+	border: none;
+	overflow: hidden;
+}
+
+#colleft #form-login-remember label,
+#colright #form-login-remember label
+{
+	float: left;
+}
+
+#colleft #form-login-remember input,
+#colright #form-login-remember input
+{
+	float: left;
+	margin: 0px 0px 0px 10px;	
+}
+
+#colleft #login-form fieldset,
+#colright #login-form fieldset
+{
+    margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;	
+}
+
+#colleft .logout-button,
+#colright .logout-button
+{
+	min-height: 45px;	
+}
+
+#colleft .search,
+#colright .search
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+}
+
+/**************************************************************************************/
+/*   Rows 			   																  */
+
+#colleft .row0,
+#colleft .row1,
+#colleft .row2,
+#colleft .row3
+{
+	clear: both;
+    margin: 0px 0px 40px 0px;	
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
+
+#colleft .row4,
+#colleft .row5
+{
+	clear: both;
+    margin: 0px 0px 40px 0px;	
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
+
+#colleft #colleft_rows_123 .moduletable form,
+#colleft #colleft_rows_123 .moduletable .menu,
+#colleft #colleft_rows_123 .moduletable .custom
+{
+	margin: 0px 0px 0px 0px;
+}
+
+#colleft #colleft_rows_45,
+#colright #colright_rows_45
+{
+	clear: both;
+    margin: 0px 0px 0px 0px;	
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
+
+#colleft #colleft_rows_45 ul li,
+#colright #colright_rows_45 ul li
+{
+	padding-left: 30px;
+	line-height: 30px;
+	list-style: none outside none;
+}
+
+#colleft #colleft_rows_45 .custom,
+#colleft #colleft_rows_45 .menu,
+#colleft #colleft_rows_45 form
+{
+	background-repeat: repeat;
+}
+
+#colleft #colleft_rows_45 .moduletable,
+#colleft #colleft_rows_45 .moduletable_text, 
+#colleft #colleft_rows_45 .moduletable_menu,
+#colleft #colleft_rows_45 .contentpaneopen
+{
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
